@@ -14281,5 +14281,59 @@
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE84VkdTeUxfU0s1UzA5blIxVXVLYjlqSE84ak5ZMjNrc1pLa2N4ckVMR0Z3N0hHR2xvTWo3MGJ6RGdmeEVBNmdBaHE1MXhOVldUbmc?oc=5"
       }
     ]
+  },
+  "2026-11-29": {
+    "status": "bad",
+    "incidents": [
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "不正アクセス対策 防御の穴 減らそう ２段階認証やサーバー更新を - 中日新聞Web",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wdF9FNEJ3VUdvVlpic2tvOS1WMC1wX0R3aktMTzNPcTJJQ2tybTBRNUNJQmZQYWU2anJpSXZEMzZ1SDBBX2dzUi1PeXJzeHZTVXVjOS1ZTmoybjg?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "相次ぐサイバー攻撃 個人情報流出の慰謝料はいくらが妥当？ エコノミスト末廣徹氏と考えるAI普及と企業防衛 - 東京新聞",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5mdU1jZTdXaXBDdUMyM2poaEQtSUFVX2hZQlFvQ2pBMElZOGlzRlFOWnNqMWhfNHNoTjhYUUMtSmI5b2xSUVRmWXhfcE96SEZOcFhj?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "総事局 情報漏えいか 不正アクセス メール6万8091件 - 沖縄タイムス社",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE14VFkwYkF1dE4wczdLR0FsVjlpbG92Q3lkaXFWcDk3NTlGSndhWGNCVjhlM0tQNDViWGJfLUlvcklsdnVZcUktaG9HYWlaMmlsdmpObDEzOTZOOEN0bUE?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "不正アクセス対策 防御の穴 減らそう ２段階認証やサーバー更新を - 47NEWS",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44ZWI3TC0tZVFhOHcxMXN2eGhRRm5BTjV1eTA5RUs4YnZxeENIYXMwcjdCQ0tGZzllUkdvTnJfWFh5NDdLbkIxQWI1Yw?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "「Google Chrome 158」に初のセキュリティアップデート　深刻度最高の脆弱性を修正／「1Password」が不正アクセスを受けデータ流出：週末の「気になるニュース」一気読み！（1/3 ページ） - ITmedia PC USER - ITmedia",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fZy14VHl6UWhvV19fT3llaGpEUHpndmNVZEZJUjZ1NzNjQVRvel85dzlhUDV6QTZ0dTE0YnF1MmdtaGF5Z2t5MGk3SFFnM3FLdEdjYTRuMmtIUGp0dmVMdzlDMlVmYkdsMFRpZlJvSdIBaEFVX3lxTE9kXzlHeEYtdWc3R3BUUHh3UW5TUkNUNXZqQWJpckp4MjBJMTFuSTdwSkV6N2ItLVZLV1FCODZxSzNnOGNuS1M4c2dlenBLSmQtdHJfUlVIcm5Pb0ppOEhFNlVLdG9iNV9p?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "スパコン機能不全で再開未定 「富岳」不正アクセス、研究に影響懸念 - 北日本新聞webunプラス",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QRUV6TDkwN08zM3JKZ19OQWNVaW1ERXdTdERjY0RRLWNVR1h1b01IcjMtNVBWdGhHVGpxT0lickNQbjY0OUoxNjl4cw?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "１１月２９日 気流［オピニオン 個人情報流出］ - 読売新聞",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Bdk8xV0RSdjZobW95OFMxQlVFQ3NhejNXRVBzUHNiR3VTcFhJbUlCMzZBVnB0Zk9ES1ZhLWxwMk83eDM2S244WkI3ZkZlUUNFYzVkYzgwWFVPM0d4b3F4RXdyZEx5THUwQWF2bVM2NTJJMkU1czhr?oc=5"
+      }
+    ]
   }
 }
