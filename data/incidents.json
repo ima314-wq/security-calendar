@@ -14335,5 +14335,73 @@
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Bdk8xV0RSdjZobW95OFMxQlVFQ3NhejNXRVBzUHNiR3VTcFhJbUlCMzZBVnB0Zk9ES1ZhLWxwMk83eDM2S244WkI3ZkZlUUNFYzVkYzgwWFVPM0d4b3F4RXdyZEx5THUwQWF2bVM2NTJJMkU1czhr?oc=5"
       }
     ]
+  },
+  "2026-11-30": {
+    "status": "bad",
+    "incidents": [
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "ゲノム・医療・金融３分野の個人情報流出を保護、違反した事業者に罰則…国による事前審査を義務づけへ（読売新聞オンライン） - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtdXRNS2MtUVNiR1MwYVFLb3VSUnZKMmswMnpkczAxM3ZiVG1seGNia0Rnd0ZQc1AtT3lMc2F3RDlMbUNxLVZZQnExSXZZQ0Rrc0dsd2Q2emtwaXVPZDI4QUxwRjlRZURHZUp0cGhRMS1CMHdJYXkyQnUxdGI2MDA?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "【不正アクセス対策】Amazonセラーセントラルの「パスキー認証」で安全・簡単にサインイン｜設定方法と注意点 - ECのミカタ",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9fQnNmM0FrMTNTZ2VvN0NLRUVvUGVWY3gzSV9yUjMwM3d0MzBPUTl1NmZTQW5tU2ZUS0kyRGlwVWs5VWw3Q1V2d0Vod3o?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "三井住友信託銀行の家計簿アプリ「Smart Life Designer」で1,823件の情報漏洩-プレイド「KARTE」への不正アクセスで - 合同会社ロケットボーイズ",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRHd0MTBfelBsVml1Z3BfM2xERERNaEEzdXFuUDVVdWlDb2NvU0xmNnpJT2l2N1lUYTJSOUJQemtaLVBJdktxUVhmZVNEYmlyUFNSTVU5MGdKREJoWmNZeEFfcFZxSzV0V1RTWHJPaFZKZ2VaWGJxdkprdFNRb1VUdXZiNktYcFlUX28wXzd3dEhrVTJuQUdWWEpTWUlTV204SXpJ?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "[本日の一品]個人情報漏えい時代に手書きの「パスワードブック」を見直してみた - ケータイ Watch",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9xczB2NWR4WTl5REJKTWVCSU5ocUZsem5Ham0tVkpTWm9PVEFUVGRDYjM3STBGT2w5M1dpZFN0U1ZidE5JZTI3c3BpM0JNRnhiaVppTlZNamg0UnU2UlIyRS1IdWdKNHNDbnlmNTh2SUU0MU9relFHMzRPSQ?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "au PAY カード・au PAY スマートローン、3万6,416件の個人情報漏洩を確認 プレイド「KARTE」への不正アクセスで - 合同会社ロケットボーイズ",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVjM5NVBvVkxZRHFiX3NfR2FyMkJrUkwxUDdUVlpBelR1YlphY1Y2SmdTWWtCYmdod1A5ZFNKSEM5MVRTbDFWTng5RHZRQWJSMHY4cWtwUDRWZk1ST3N5R2ZGTmpYSkx3bFBFOW00WWJSYmZ3bUpPNVJTYk1GcDI1U244R2Z0X2tremZhaGw4X2Joa2ZMb3pPb0ZuMndpRERUZ2tn?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "大丸松坂屋百貨店にサイバー攻撃、88万2,519件の個人情報漏洩を確認 オンラインストアのアドレス帳から贈答先の住所・電話番号も流出|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQemV4STkzRl92cmNMWEh6bXV3ZnAyT01hdUhGZmF3R3IwWFhxQUVSWFU3U3BEcm5IajJaNlBoVFFueVdsbF9uVmVlOTRNeFd6ZXR6UDU4dVRaSmdVaGk3NHNDVWpzclJreWJsVV9vXzQ4TzhVRDE1SUUtLXVyczRCaUE0TUEzd3k4MTJyODBGR25odkhNTHIwb210N2NkZG9tcmprbzZWNTNaMFdNTjRkSUl0Ynd1dnEwUFE?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "情報漏えい後に怖いのは生成AIが作る偽メール。個人が同じ技術に明細を読ませて不正利用を見つける手順 - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaUZZai1Wa0tFOWhoVGE4X1JfZjRyTUNma2R1NmUydVRiV1c3V1VCbUoyeWxKcEUzSnpYVF84UWQxUXlENFU1OHkyazBNa3JvUzBHdnJHellJTkotWXJLcHZuWW95VGxaeS1oUklkNDd2TXF3SGZKSHhrWndoZnRaMkttdVc3cTU2?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "米SAT運営機関に不正アクセス、個人情報流出　AI悪用か - Chosunbiz",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTnFlY3hBMzNPMThuSl81QzhGdVVuV3ZxaGg1YnFMOVk2aksxV2Z1TjFxSTNHUVZNS09xanVQMEhKSmxGelQxVDhacEY1ZTVRWWM2VklELWpNNkFKSGtjRzhIRDl1ZDM4aW83RUlDdHBnaFR1cTY5NDBSRFFwc3BpanNVQTJkeDRs0gGcAUFVX3lxTFA3bmN6TUhOUnpjV3JtNklybzZtcTJCNHhjNkRQb1lrbDc5ZWRBOU5Mc0VnUEE3M2pjWl9EUGNvQUE5UVpDSDBQb05VQVhPTk5FaG1wT1o5MVFXVmRmUFpxQ01sdXhidVlRTlc5N3JmeXcwdURkdDFVaTgxZDJSTC1xTVlwUVhpUURWaUVKcE1jNlRPUWs5VVpXYkpBWA?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "大手法律事務所、個人情報流出で罰金25万Ｓドル - NNAアジア",
+        "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA5NFIweThhQ004TVZLTXFiLUZxR1NWeDN0aEtIWVV0OTNJRktPNDhxd1BXdDlGbHJHMDlxM3h0eks4aUotRnc?oc=5"
+      }
+    ]
   }
 }
