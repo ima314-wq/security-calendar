@@ -15481,5 +15481,38 @@
   "2026-12-04": {
     "status": "clean",
     "incidents": []
+  },
+  "2026-12-05": {
+    "status": "bad",
+    "incidents": [
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "楽天証券 個人情報漏洩問題 被害の補償を検討 専門家らの調査チームも設置 - テレ朝NEWS",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9EXzBka2RQQWVKOGVWMko5RWY5WUxMZjhoXzd2WUZIZzJzemNyakpVd2ljdUx0ZDFwRUhGVUoxVVV3ZkswMURsQ3NqSThWVzE0NFotSU9YV04zUTlNbHhVaGxsRWJ0UHJUUXd5YVNsTklKUQ?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "ほくリンクで不審なポイント減９件 北電、不正アクセスか（北國新聞社） - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CNnRzcmp2Wjd0djNsUGhHS1VMaGNsSXpTamktdWYwNzhxcWYxMXV6eU5Pck1rZ3lYdlJhUVNKTktFRTVuV3lWN3ZGaU1qdWp6Vk9FbUFDOEpMMEJpWkZCN2VjbkRSck93aDdNRGRKMWQzRGNuNUtxWW9FUXVURWs?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "家事代行のベアーズ、氏名や住所など18万人分漏洩 不正アクセス - 日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8yQ1hRMG84blM2VmxHamtsRk5jVldWYnRMV1llR1I1ZUtoVmxydFVZUWM5Q1REMi1FQ3lVODdWN1Z1N1hJOGVabTdlN2ZWcEhoRUdObWJEUkI3U1EzSkFxZ1RKX1F2dXhwSXp3Nw?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "「ミスド福袋2027」先行予約を中止 「ミスドネットオーダー」不正アクセスの影響（オトナンサー） - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRNVYzWUQzYzhRLXJqNTJZQ2Y5aEloOUFGOHZvSVVYc1VUZjc1TC1EenIxeEhyVkdIcnZzaHpVMTF2cHA4bWh2RXBTUXVhdTJMMUtnNTdzeWhtSEx2clpSdkc5TGVQZU9acWJtUS1tUzEtMUJWclBLeHZ3YmxmSzQ?oc=5"
+      }
+    ]
   }
 }
