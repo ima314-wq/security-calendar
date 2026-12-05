@@ -15514,5 +15514,45 @@
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRNVYzWUQzYzhRLXJqNTJZQ2Y5aEloOUFGOHZvSVVYc1VUZjc1TC1EenIxeEhyVkdIcnZzaHpVMTF2cHA4bWh2RXBTUXVhdTJMMUtnNTdzeWhtSEx2clpSdkc5TGVQZU9acWJtUS1tUzEtMUJWclBLeHZ3YmxmSzQ?oc=5"
       }
     ]
+  },
+  "2026-12-06": {
+    "status": "bad",
+    "incidents": [
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "保護者、子どもの情報漏洩「不安」68% 自身より13ポイント高く - 日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ib3Vld0U0WUV3NTZIYzNrdElaS0Iwc2ZYbWJBYWdSVFczRHFUZ3FEQTBZWk5Wd3BRNFZQN2k3NnZUTzdLV0xDTy1qUUpQZTE4aFk5cWVvaFJoSHFIWUVjV21EdmY5bDBqR0Q0RA?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "1社への不正アクセスから2200社の顧客情報が流出…プレイド「KARTE」にみる外部連携のリスク - 東京新聞",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8xT0UzN1k3TTZQcHJ1clB0MVFWNDgyUjRibzkxNS1GbEVHaFFwUno2LThxQl83RXhpZ09STDlEem5KV19HTFNLc0J0dFhSM3U5UnJR?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "個人情報の漏洩被害、救済の仕組み弱い日本 強化を拒んできた経済界 - 朝日新聞",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1uLWEzVVJJLXoxR3RoNGJVZlhsS0NuaVhNUGJQNGtTTUxIWndJV2hrOTRVbkV2b1N1b0pGWUVibzRBczhwX1ZpVVlxZWxUeWhjZ1hhWkJ2X2U3eEo3bXdSMmpkZy1aczg?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "109シネマズ 8・9日全休館 不正アクセス受け - 沖縄タイムス社",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NcHFwanlwRy0wR3dJNmhHcE1RNF8yY3FMZERNQzRSb3NTTVZ1Tmlnd2dGMkFlNk1vOVJfQkpOcEhFenF5aXM2b1lCVW1scm56RlBvdFlMbC1wZkNTaXc?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "映画館「109シネマズ」全劇場休館へ。不正アクセスで、新規チケット販売は既に停止 - https://kawariyuku-machida.com/",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkUVhEM2FWY0Q1NGpwYm10SUVISEI0eTFzeThEREtWOW9JeC14Z00teGp6a2hvcFN6X0VkT3NWV0tvY25YSnFCY3RNaDhNVFhkWEpqT0hwRVFySWw1OXc?oc=5"
+      }
+    ]
   }
 }
