@@ -15554,5 +15554,87 @@
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkUVhEM2FWY0Q1NGpwYm10SUVISEI0eTFzeThEREtWOW9JeC14Z00teGp6a2hvcFN6X0VkT3NWV0tvY25YSnFCY3RNaDhNVFhkWEpqT0hwRVFySWw1OXc?oc=5"
       }
     ]
+  },
+  "2026-12-07": {
+    "status": "bad",
+    "incidents": [
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "【相次ぐ情報漏えい】「怖いから現金払いに戻した…」「結局アナログが一番安全？」みんなが実践する涙ぐましい防衛策と湧き起こる不満（LASISA） - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSSzRNQzZheHU5R0tUZ2FGRHZhQU9jV2FZOG1Ud3BmVjdTSDJkRGp4NFV3OTN3dzRCZnFWU1hXazE0U1RlZ2MxdWR1X3N3MnY1ZGtQZTc0dHpkQ0xXQVlHVlRzWVdWYTdsNkFfVW52U2hIMFR4WHRNRW9SdXhTdms?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "GPIF、デジタルアーツへの不正アクセスでメールアドレス8,859件の対象者に個別連絡 外部調査終了も実際の情報取得・悪用は未確認【続報】|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdkZnWlE0ZFFUTFAwRWRrWHk4V1pTU0NGMWJqRUtHUTlZb3pVZV9CaWNIWkFtRFo1T0thVWNOcWZjZUVrS0xHQ2RzcXlyckZOZ0paekM3MVRqNFhfMk4zbnllSlhNWEt0OU5QRU1ITkE0TGRQVUFTdlZkNWZwREFwTHZjT3AxVmw4VUh5UGNCdU96TlBSY2VEX0RQWlgwRFU?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "SaaS統合管理「ジョーシス」に不正アクセス 利用企業のアクセスキー窃取のおそれ 発覚まで2日半 - ITmedia",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6RVl1Sm1pVUNPWTI1a3dvbmtrSnVZTE5NM0d1QjdrRXIwT0dTR1IwbE5NZHV6Q3ZhMmpRU2tzbXRkM0RLMVBvQTN3Nm5HWDByR3F0dlJadWEzXzV1bmtYUnBvUnplNFh1S2c?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "2027日本経済総予測：急増する個人情報流出 潜在的損失額は数兆円規模に 末広徹 - 週刊エコノミスト Online",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aTXJfQkY2Z1NwS3NVb19NNlB2a2lSa2xXVkFNUGhJR0Y2WHgzaUtUZ0hRYmMzNll4TzhRVGNhdlZUYm9HVlk2MGZMZVZLSG9Yc3E0a1RCbGlmVXZKdDVBUDh2ZVpJZ2VmYUZCMnRSREp0SzdJbVJkcEFOemd0REE?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "ダイソー、26万件超の顧客情報漏えい 別注申込データ約6年分 システムの管理者権限を不正取得される（ITmedia NEWS） - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xLS1SOWZjRzhBTHQ4WTVlUURsbkJUc01SV3J5cHZIRzI2bFRNc3RERFZ0SWgwdkRKRmRrSnhtNWVBb3RMbXdUa1RxODZ6OFVsV25BZHV3LW5FbnUwdjJhNDd1MkZzOHU4VmRPREpVUVJhTlg1Rk5qcVhJekFZV1U?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "産業技術総合研究所（産総研）にサイバー攻撃、最大1万6,372人の個人情報漏洩のおそれ 役職員や外部の連携先関係者が対象|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOG90ajJhTm5XaVhfMVQyc1pKUms2QWw0bEFIX1l5bjJsWE5Tek1DT1ZLZDIxSUpYbUpMTmpsSzVtOFYzMXlPZFFkMUFkdUdIQ2hLcWtwV296S1hLdERxaUQ5UlRrU0M5QkhXTkNmT09LRjlFTWsyZkFkbUxUM24wbmRfUjVWQ3JiS1pXTkJjb2g4QkZ5YW96VkpYU2tDbzFVMUhZdmxUOUYycWkzQlNwZ3NvZzc?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "会長退任のフクダ電子が第三者委に“圧力”か、現経営陣にも夜のクラブ活動から株式情報漏洩まで数々の疑惑が浮上 - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41SHpSOExtS2V3QjI5WE1Ba0YxMDRoNURCZnFwUF81S1A3WkxVcjZUZmpwVGdEWTRyX1p1aHphUU1OSXFQSGhFaUFsTEFWWVpwWEpvY08tSGRDQnZHdi1aSkt4S3doaFVuMkZBT1dSYktPX0p2NEFqOG5NYmZWRlk?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "映画館「109シネマズ」全劇場休館へ。不正アクセスで、新規チケット販売は既に停止 - https://kawariyuku-machida.com/",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkUVhEM2FWY0Q1NGpwYm10SUVISEI0eTFzeThEREtWOW9JeC14Z00teGp6a2hvcFN6X0VkT3NWV0tvY25YSnFCY3RNaDhNVFhkWEpqT0hwRVFySWw1OXc?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "水務署、1400社・団体の情報流出 - NNAアジア",
+        "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB6YXJhTElFSnZYaGVWUjR2OUJXY3g2R2xYLXF1RjA2SHQtYkJ4VmxDUlVSOFJzemk1OVkyam5uaFMwZ2cxZkE?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "マツダ、委託先サービス「KARTE」に不正アクセス…顧客の番号が最大11万4446件漏えいの可能性 - レスポンス（Response.jp）",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LWG8zZjBXXzFaaDhqaXh5RWtzXzZNNE9GYVQxck9vbUQtd3d2TUFCeGV4QmdHa1VuUEhkVlhXWXdodk4xSW9rVDFNTTBUQzFmVGxxOHRnMHJqNlluWGpr?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "会長退任のフクダ電子が第三者委に\"圧力\"か､現経営陣にも夜のクラブ活動から株式情報漏洩まで数々の疑惑が浮上 - 東洋経済オンライン",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9rLWs0UjR6cE4zSW1DM2J3ZFJ6R1dYV3ZnT1JUVWVwanhnakU2a1cyQVFFU2dUS0ZCUm5ORGFOQ1ozVW5GSXFabXVGZWM0eURaTVE?oc=5"
+      }
+    ]
   }
 }
