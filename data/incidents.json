@@ -15963,5 +15963,171 @@
         "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE02RFNNbkhQemFvcW5nWVl0RDNNbkZSX1h0SG9WcW8ycFZjYTdhLW9RNGlycEY5YmhyUDRTNmRscXJxSGVpd0diM1RB?oc=5"
       }
     ]
+  },
+  "2026-12-09": {
+    "status": "bad",
+    "incidents": [
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "情報漏洩の公表で顧客が知りたいことは何か？広報技術でなく、ガバナンスの問題…GMOと無印良品の事例に学ぶ - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03WUZlY0xKOVNCZjNSV0h3VFhKZkNCeEpRN2c3UDBWMWVYd05pTWZSLVBoRVAwal93YUJhdHZjRDZqM3cyeGVHUkZ4UXhDbllUTlhVUVhqTzJrMk9PWXpjaUFiT29ULUxfakxUSEQyOW1xNy1XeFQwOUNaZW8zQWM?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "沖縄総合事務局が利用する Microsoft365 に不正アクセス、6万8,091件のメールに含まれていた個人情報が漏えいした可能性 - ScanNetSecurity",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKNC14dFdnUXAyTGVOU0YtMF94SG9UNmZTcjZtWklGdjZ0N0p4Z3FRcXlkd3dLX2M3c1NZM2ZpS0VmeGg5Vk5lbkRxRWNDUjRPdm0yMzVWODJCOTdZRndESXhSd0l2SzZnakotRg?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "日刊スポーツに不正アクセスか 各紙でテレビ欄などに影響 - NHKニュース",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByT09samhlcGdfZUdLQTQ0dGU2U0RELTNGU2wyT2F2UHlIQVBYaEo1NXlXUGNkSTMtNHc5SGxUZ3ZBRVNaYnRJNWk0WFlBS2pGM1QzOTVvUlJsTzRKWjA0?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "よーじや、13万1,557名の個人情報漏洩を受け退会者情報の削除を完了 退会後のデータ保存期間も見直し - 合同会社ロケットボーイズ",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUWhZZ0o0VW9YcWRobU0tczdyOERhVi1YMFJIbVRPMVR5MVo2Zy1idnE3TmhsSHhzbmR5bDl5RXl5YTJPVFJaSVNMaEdtNVU4RG1pdW1fbWY5X1pVaC1lSEswS2VCQzV2THg3ZTlPX1ZTWDhBNnJQemxXRE9MLVJ3b0lQM282bWxwTmJnbXVKYkNVV2tkWTF6WjhMLUNTNmVKVmFZY2c5a3JaM3Q0SDg0SVdpcTM?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "福島県「健民アプリ」サービス停止 不正アクセス受け:福島ニュース - 福島民友新聞社",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFbmpGS3E1dmlDYlhGV0JJdEFlTEtIOTZKWG1oVGJMbm9ZUlBvVEdnOEFCcmlxNU9ETFBjRjNEbm5WcDkybHdXRm04aFVHMF9vbmhQZEY0ZkNMRUdHWjdud2pLZU1xV3M2?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "パスワード漏えいからの不正アクセスを防ぐ ID管理SaaS 4選【今こそ導入すべきセキュリティSaaS 20選】 - ASCII.jp",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9uMHBOcjdscmRxLVZTXzhJREZmZW1RZ2VsbnE5LVYyNEZkOU9aUDNUSUFYQUhpNmpSRUtkUlMxZmlwUldPdkkwMUFJUkhHT0Y0MktaUw?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "AI 攻撃基盤が消防・救急システムに不正アクセスし出動情報取得 ほか [Scan PREMIUM Monthly Executive Summary 2026年10月度] - ScanNetSecurity",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HbXNGY1U2aW04MUVETWZ1aHhzWmNSeFJMUDd0eVk1VW12UURQLThMeDlBdXYyb1d2NXJNODJLT19hY1dCSEdzSGQwT1M3am1DcXFlR0NmVjkxMEhTTFlXRGxJY3FiSEwwLWNQLQ?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "「一般公開していないから安全」はもう通用しない 不正アクセス4つの手口（＠IT） - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FS2o0UmNKWkVUa3JuMjY2UV9hb0U4cjhmdl9WOG5Ncnh5MDB3aVVGU05jaWFQRUpvX0V3QlBCU1JsZndSNDVPNjdkRW5QRHN0Ykl4N0NRTlBoclRYaGVFQ05HV2x3Vm5GNk9BeE1FUjY0MllwM3FLYlI5QU1FZkU?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "「知名度14.8%」でも選ばれる。情報漏えい不安で35.3%が大手ECへ流れる中、自社サイトが信頼される条件とは？ - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qampQZWhFUW9xWkxCVThqQXo0czJ5Zm0zb2FGRXZTbkNQWFlPQ3hVQS10VXZKZ09POExYMHRyc1R5eEhIdW43d284NUwyT3F5NmtUZFp0ZFNESmJ2djVMSWZMV1QtcHYxMWNsb0ZnejBTT2JQeWVyZkVha1hhRm8?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "メディカルノートに不正アクセス、すべてのサービスを一時停止 - ScanNetSecurity",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WOE82a2drcVluZnhxUkpLQVVld1RGaHdIZkxvVHNMS2VzY29xUkFzUU1jbk44bVV1S2x4QnA1UklOLXI1THNXX2VtLVlySDlCQmNqdkVTNGtNdC1ZRGNnT0hVRG9XUFlLR19Ldw?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "109シネマズ、不正アクセスで全館休業 座席の二重手配対策に弱点 - 日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CcXJUeGlBbVlDdGM5UVhqZXFha2FfQ29FY0hXZUx6RlpQYzFnaG5zcy1Tc3l6NDUtLTRVbUJ0UjFNTEVFY2pXRXlPd1pnNmcwYThBV2EwRXJlaGx2SU5yQzAtdm5qeUk2ZkdLbA?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "福島県「健民アプリ」サービス停止 不正アクセス受け - 47NEWS",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE16Y0lsVVVUc01WQkY1Q3lJc1EyNXZQY3draC14SmgzZl84RXV3Y2VFd0lHd2dzWWc0X3RNYmtNTElUWEc5LWp0UV8yTQ?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "破棄すべきカード番号が残り、情報漏洩 サイバー攻撃の対象になる事案相次ぐ - 日経クロステック",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXTmMyMC0xU2I5THMtcGFjelBfZVdjZ2U3Mk4wak5vV1hZNFVxT1lCQW5ldmZaS0dESTRScDNSaE1hY1FfZ09jVEJCMmZ5QS1POExSSldfWFBFWTExYks0eUJHWERoSVZMZUVIaXo4Z3prQQ?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "ふくしま健民アプリ利用停止 不正アクセス、一部情報流出で調査 - 47NEWS",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5NZUpJQU03NndmUGM3NXYzei1oNWtCZ2l6cE5leGlpQXg0d0Z1NTVSTjJaOUZ1SUNsNkxXWFhzVzlBSF9lbnk4ZFN5QQ?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "情報漏洩の公表で顧客が知りたいことは何か？広報技術でなく、ガバナンスの問題…GMOと無印良品の事例に学ぶ - Wedge ONLINE(ウェッジ・オンライン)",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE96Z3dzWHJkY1BGR2VvZTNfNmhXMm80Sm1VWUtZampISnljRmdwMDdESzVqN0t0U01PT3hRcGNPVlpFQ01aeGE2S1BRMlBmSUhvaGdN?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "ふくしま健民アプリ利用停止 不正アクセス、一部情報流出で調査 - 福島民報デジタル",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5nOFZsQVdnaXI5cERmRXg2U24xZjhKREJSS1E3M2QyV2lhR0RZUjJaWEdQVFZoM19VUTVZWjF5N1laMlRnZHBTd0JHWDFqaWM?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "日本訪問看護財団、研修システム「manaable」へのサイバー攻撃で25,165名の個人情報漏洩の恐れ 会員・非会員が対象 - 合同会社ロケットボーイズ",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNc0FoZnJnZzh4Rmw3TEFfWnhLekpBYjU5RVFDdjBRdENBUm5CeFR4MGNhRHZWV2VkYUF3dkdpUGhVTFFpdlN3cUljVm1KLTBIbHVIaVBHTEUzQ3AtU0IxN2l4VUxPTmFCbU1vM2Vaa1VlVklJTER4TUM4REtJSjZoSWxmY0VNUF9UamlqQnYwX3k?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "JPモルガン株が一時3%安 SNSで情報流出の噂 会社側「証拠なし」 - 日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05WnJZMWxHN0x3R1JzVXdpWlJ1T1lFSkZMcnY4dXRSX2RuM01DZkJ5ZlBydXhtck9EOTZJOW8zanlWeE9xTGU3dHplaHg5UUNER3Vzdk1aMDF2NUZKdU1KRGJ4U1hnVmEwRnRodg?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "Microsoft Azureの脆弱性がサイバー攻撃に悪用、認証情報流出の恐れ - マイナビニュース",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90bkRzYVN1R3dZaGN5cWVDbFJVbmNqdzFTSm8tWlA2UGIxaXFkMndGcWtqQ0dXZ0FOU1ZlMGhCUjZyekQ1Z3NmZWlRamwwLUJkUjVrSXlWbG5SQlBySldWNDVnemlwQ1pT?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "不正アクセス問題を受け、GMOがタスクフォースを設置(財界オンライン) - Yahoo!ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZmY5NndaV29CcTRWYklQZTQ3S29mMDdqNWNxNWotUl9TZUlkcHlYbGFsN0paV0IxMVRIMzdiX1NJQWFRN2d6WGlPaFhPMDBhdTktcUNGQzZIcWRBeGdGZ3NjSDIyRl9OTGFOZ1oyMG1zZTRfeEkzbk4ya01IVVdwaFhWMnB2dDg?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "ＪＰモルガン、顧客や内部情報流出したとの情報が流れる 同行は否定＝米国株個別 - 株探",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WamhTQVFYSl93QnkxVldHVFZXUFFwR21SS0lXNTJxREhkZi1aVXZMQURTZ0dDSVAtM0xrOUlqTFdVS1VwRzk1VkJEUDlveUN6VXc?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "厚労省の臨床研究システムに不正アクセス PDF約5700個が漏えいのおそれ - innovaTopia",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hcFV3YnlNd0tRMEpsS3V6NkVybi14YjAxYl9GRmkyQ3hZY3BrckpQUkxjMVdNVjFzVE05OERMLVZxS2x5U3UyenA0ZDh0SWZ4R2M0cVJTVzREb3M0c1hSalZtX2RtRE1HU1NhdWdhRzJpQzA?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "情報流出・回答の偏り・誤判断、中国AI「3つの不安」 先行企業の払拭法 - 日経クロステック Active",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcUIyeDA3WV9QY1pIS3dzbURpcjJLeUZQNEJMbU1LNG8zZ0lFZUpIUEY1cXpNc1M2LWpUcmttazBlTndVUV9pZmFVUzNmakZ1T3BJdl93Sy1CV1hSX1pQbm5KS0FDNG42bEtBS2lOOUxScGd2VWo5SUU5Q2IzZTN3S293Tm1LRnhRa2tqSQ?oc=5"
+      }
+    ]
   }
 }
