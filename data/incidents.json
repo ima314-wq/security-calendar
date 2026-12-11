@@ -16435,5 +16435,626 @@
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORldqTHE2LU9Wc0RPY1ZVT1VReko0TUhKMlZYNXk5akhQMWxDTUNrX2oteUZyRHRCakNpZzhaMDVHVnBWUW1xZFphMjNpc0JHakF4VzY0eDJJbkJHbDBLcW5SQW5Sel9JWGpHeHBvYnZBbGF0ZTc2V2d1NHZVRjV6c0tOSUZTTW11MnZPRkdudUNRNmdyYlc3bGt5Zk1LY2lzMUNxemJZb1lNQk5q?oc=5"
       }
     ]
+  },
+  "2026-12-11": {
+    "status": "bad",
+    "incidents": [
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "【重要】外部メール送信サービスへの不正アクセス及びメールアドレス漏えいについて - 利府町",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdXhPbF92ellRLXRmWGQ1ZmlJZWxTdkE5Vkx4R1FfNzl0UUFPLVAxR3hWMFZXaVkxOVpIdFgyODcwc1p4ZE1NMlYtWkZzVWpfeXlsOFdwQTJ3cEpTMGc2QjVwMVllWGpwQWlLelZFMTRwODRKRFZkMHBhSUVhX2xxNDF5bjVJN0pYSnVMLVJFbw?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "シンガポールの空港で不正アクセス パスポート含む170万人分流出 [情報漏洩・個人情報流出の最新ニュース] - 朝日新聞",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fbWZfSHB1cEhzWnU4OW9ESElFakdKQ1kxekpab21jaEFITzBxQ1hpZWJUOUZzNFlTWXNSQlZMUXlKUW5oN3gzajd2V2t5Z0dLZUpNMS1ZNS1vUmR0RXhBcFZGUmx3MzQ?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "アイ・エス・ビーが提供するMDMやデジタルサイネージに不正アクセス - ScanNetSecurity",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OUzBvbXg1alBrTnhBRnNERzU3UTdjNTQ4cXFIQTlxZHZxTUxyWXRSUnhiLVU2ZHdieUw0YlNuX0JOZnh0Ukswd0NHSmhfaXRHWU93b2tYQk5HREY3LTdDZkpwR1lTZjNnRDVMUA?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "メール配信サービスに対する不正アクセスによるメールアドレス漏えいについて - 八戸市",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeFYwaEkyZ0dCcVVMcUpBUFJIQ3RIQmpFLWctdS1hcE1UUVlSMmZjNXpDWTR0TjhjbkZkZTZrVmFiYW1palZ4NnhJQXU1Q3lUSGtvZ0I3dzhfcms5dDV1c3FvenNhdUdQMzhlYjNPUVQyQ3FocUpHbU5LV3dDNVN0NU90R2wyM3JCRjk3ZkV0MlZ1NVJI?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "楽天証券の情報漏えい問題 発生からの経緯を図解（Yahoo!ニュース オリジナル THE PAGE） - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yM2t4N0JabkpCZktUakJiVXNNUmd4WWtiNTVLY2F5MzZMTkxYZ0ZGa25DOXRzdFVudVdNRTZ3SzhQbV9SclVLS1RVM3llNG9hMzdjR0ZVYXZXdXZqQWpsQTl0QzFMSExaOTkydWZHSEZQYkFJYWRkLU5hOTJCV3c?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "ゴールドウイン[8111]：当社ECシステムへの不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ 2026年12月11日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sNHJLc1hia1ZJV3V3b09UM2FZeFBjR2JrTnE5aWNYVE14am9KSTVQNk5UX3F3TXZLWllSMEdnOE9BeWFuTDdQSklCV3hWb3RwNFBMVFFIdjlXS1JnRkUwNzZ2Ry1RVnd5NVE?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "楽天証券 最大約156万件の情報漏えい 顧客の年齢や性別など 外部委託サービス「KARTE」への不正アクセスの影響で - TBS NEWS DIG",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80TEJaMjhfSDdGMWk4RC16d3VlOWpsNzZYRGhNNHAyaFZYWklMeUZVRHNYTUwzZy1LTHQwbGpJbUFiTUNFdG4tN252NTBBV0NOcXcwZHVXWQ?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "【お詫びとご報告】外部委託先への不正アクセスによる当社会員情報流出について（第４報） - 南日本新聞",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSnM2ek0xd25MUTk2M1NXbnRONjFJVzU4X3BhdmlSNTBDUHBTaTYwbWZRVXdjSUZzZ0p0dURjSllYTG1kMFdsOHo1Q2NoWkY3U0xDcnRacjhwNlQ3bDZuc1dzcHZsTzlQTFZHTTFPQTRuWVFJeUZZakdTRVVKOGxNb0ZMYVNzb2tobXhRaQ?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "東邦ホールディングス[8129]：当社子会社（エンタッチ株式会社）における不正アクセスおよび情報漏洩に関するお知らせ（続報） 2026年12月11日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kTkszU1g4M1FuX2JEZ2dQN2JYMGVrdVdNd3IzTlhBcS1GcTg1SUE3LUNZRGF6bm9ORFRYaTdOYWduQXo2akY2b0gzMi1KSkNTLTF3MFNQbWRhZVMta1ZydHBCMmFvbjdoeUE?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "ZOZOシステムに不正アクセス、開発環境のシステムの脆弱性を悪用 - ScanNetSecurity",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DaHFVeVJHcEJrdFRqZlc4M2xjNVBraFlDSU1VZWRsckRhaVB1cU50dFRoWlZYUnhKQk01OEE2a0hzZlU5TjIzQUZ4VGtXV3BPNXd3TzcwUmxUemg0X3l1TUozRVQ5YVhaSGdIbw?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "楽天証券、KARTEへの不正アクセスで顧客の年代や性別など最大約156.8万件が漏えい（テクノエッジ） - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRd2VETEl6VlNaZTIxNnQ4aXB2OW1FMHFmZ0pueGUtUnZPc1JuczBjVmE0S0ozWE1fMnhaTnF0QkZsS3V3WTdWR0QxQndXdTZ5X0NvdGtZV0QxSG5hUzNKZ0oyOEk1UDZ3Tnd1WGQ3dXo0aHNuSndxTDZfdk1DdHc?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "ユニリタ[3800]：不正アクセスによる情報漏えいに関する調査結果および再発防止策のお知らせ 2026年12月11日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAweHJQd1lkRXoxdk1GY01yOVFxSFhETGR3OTVseDNYcXNjTVIzbk5xYmluMjN3c0ZEUXNDZ1lPTzl2S3d0eGxlV3c4ZkZkci10VWtMalFUQ0poU1gzYlpIVmRpOTZ1RXlnQ0E?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "109シネマズ公式ウェブサイトに不正アクセス、12//8～9は全劇場を休館 - ScanNetSecurity",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WMHNNbjBkRUsyVnFfcWhEOGpCVTFwcnVCVDc2UklrTURQRldYNG5xQkJWRWk4SlZsNldTYmZlSkFmRzJlQlZTa0daTDVsOUJqZjN0Ulp1VGc3Wmk2RVNZRFBRZGtIU3dyMnNpVg?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "県庁内からの個人情報漏えいおそれ、10月以降県庁8部署で確認（RBC琉球放送） - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYYUNkQ0dKUWtrcE1ESlM1ckF0R0REOE5iMXM3aWpMeFoybmx3Nk1XUmtIb01QU3dxaE5uWmhmejVFWDJQREowd3JtYV9sbkc1Tk14RW1aWkxCOTBQQUtRd0lHUm9qdTU1TkUxcmpKc0RzbFotRFNpNXVlX2d1M1U?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "（時時刻刻）情報漏洩、止められぬ今 日本は今年６．７億件、昨年分の１３倍 - 朝日新聞",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8wSklZODduQ0dpRWxmeE1fbWVMZGJhbUlCS09fZHczc2ZtRG9kSnBxX1NMYlVUOGxJRWtLT01RM3JMXzY3VXIxX1JXckpOa2dSRmlzdzBsRUlvcHhs?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "楽天証券が情報漏えい問題で会見 - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVaWlzN2dJOXpLcWtSYjc1WnFXR0hpVE1INGhqb0w0RVAyamhBczhQNHVZaUlIY2hvVlUxTzFxU1RYWWM5M0pDWndrQXhWUENuS1E?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "情報漏洩の楽天証券、16時から会見へ 楠社長が出席、補償など説明（朝日新聞） - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NOU1EUFFTMGVBeEVPVWFHNnJYZUNneHlTMzlxYWo3ZFplVEpQZy1KSkw1el9kQjV3WUZ2LWJWSUFrbk1hTU1CZTlubV9kNV9WNGc3UV9xb2daZkVOWVRndHU4MzZVXzQyMXJhcVUwM0NaUDdhTkVMbXFWNWFFVWc?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "RKKアプリの会員情報流出か アプリ運用会社に不正アクセス 不審なメールにご注意ください（RKK熊本放送） - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rTW1fMlY1Y2JUMEJfTDlwSXh6d19RT29tTGRFaFF0R1E4b0xRcEk1Q2tvMUY3N1ZmaDYyemVRYi1sNjNaVkVCUUltN3lFbkMzWWcxbHllbDM2c181VlgxWjk1RlNEbmJ4N1B6OVBQd05RVEVUQ1FVS3FPc2VnUjQ?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "北陸電力「ほくリンク」に不正アクセス 「ポイント交換受付完了」メールで発覚、45件個人情報漏えい確認（石川テレビ） - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WRVpPdEVCX3dONS1QNFp6dDVsRW5aeTFmc1VTblhEeDRXRElobi1qanppTW9CNnlweWQ1SzV2TDBuSk1FXzloTnE5ZGlSS041aUEtNDJaYlJaaGVWWF9ybjlxczNiNEVCZkVKUWh4S1d1ZEJaN0s3dmVHVE4xTWc?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "全国銀行協会、12万人分の情報漏えいの可能性 本人申告・開示など（Impress Watch） - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14ejNJVVluOERSMWhRTmJKYzNYQ0RnU3pQWVRkVDgtQm5wWERHSzlGb3FfdTllRXFvMDliSm92b3gyOElVNDZjWjV5Z0h5RWk5V2NlaHhPMTRobjF6Y2Roc3ozR3ZzVE1OdVMxem9PbTBtYW5HUmdyS3FDQ0Z5bnc?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "和歌山県看護協会、約8,000件の個人情報漏洩の恐れ 研修管理システム「manaable」へのサイバー攻撃で、本人が登録手続きをしていない会員も対象に|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZmx4ZTB4RnBxaXNvOXFSbjFqczFPdVNqekMwU2JycmpUOHJVZTRGYzh6TWpkTW9BVTZJNV82cnVZVUh6YjRoeDFzMDVHWnZNU0lCaWtiTnE0NWJRdXFsZ3ItV0g2d0xsd2loSUI2aEdkQ1RKZTNySTdiZXFQRXhHcmtFbXNGdmFEUmFzMGh4bkI0MllPdnl2U0Z1MWxvQWNSc082aUN3?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "「イラストAC」運営会社に不正アクセス、クリエイターの個人情報漏えい 休止1週間、再開めどたたず - ITmedia",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvZTVxYmRJZnZseFNoTGdiVGU5cDB1dzZCVVVyTVFkN3V2elB0Q0JlSGtBTnhHc2xvalRXS3ZwVVE2c01vcFI4Wk9ZQUVHdm1laFBabk5EVldpdC1hY2NRQWg2S05rNmctcnc?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "バリュエンスジャパン「ALLU（アリュー）」で最大7,005名の個人情報漏洩の恐れ 顧客リストのURLを8名に誤送信、購入・買取・査定履歴も対象|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORU9EVGIxOFNvb1d2V2FPYXdVUUk0SllOcmdkNWM4OHhUYUpEMW1ISWh0V2FiYXFLcnBQNEVqdmxPSVQyWFQzcEdZU0VXbzdtN1VRVE5ZWUJDTGpvX3ZLal90SlJkdGhDSkt2YjhaeUpzZHd6bVR6WEtqZE4waHdsNTI2Q0ZIVWQyZHhoTnBSbEpaczdiUU9uZ3RhdHZHNUlMRFV6em5n?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "証券会社への不正アクセス、11月は前月比1.9倍 金融庁 - 日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LaUhTcGFPZjRGbnd1N0VlQkhFNXFCd3BCai1XbXlMTFFmM3N5anB1UWhEdHZWbHFDSzVQMXh1bDBDWVkxRE80WVlZdk1VMGYtZS1tNjc3dnl1N09WODdNSDcwZE01VHRkeUllag?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "オートバックスの不正アクセス事案を他人事にしない！工場の「アカウント防衛術」 - MSRweb",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBldGJxbEZib2JaSjUzSnBZU2E0aC1IN053cDdpSXFnWVlEZjZMZlRXQW1aUjljQzdEaEE3MHJESEFvVnNsV29v?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "Ａｏｂａ－ＢＢＴ[2464]：当社システムへの不正アクセスに関するお知らせ（第一報） 2026年12月11日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMY3lJSkZjX0RMYTFfQ0ZGMTM3YVozdDUyYkZHYVFmc1cxbnJ3aXN6Y2tXUWpocjZzVHJaREdqOVdBUkQ0YWZMclhORnBNUktseTFnOTVTSHJORTV2bF9BRmhGUTl3YWg1c0E?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "GMOグローバルサインHD、「WADAX byGMO」の「あんしんWPサーバー」で不正アクセス、一部サーバーの設定ファイルなど含むデータが漏えい - INTERNET Watch",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80YTRPY0xwNlVvbnJnQ194TFRfV3VQNW9JUUNSUGh1UGRJanRzTTJ2eFJzWEUzdXd3cnF4T1liWng1Y3hNblZ1VEQtMVgyTGtrOGJvUEo5ZVBnSklIS3NOTUZhcWlpR1hueVpn?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "楽天証券、情報漏洩巡り午後4時に記者会見 楠社長が原因や補償説明 - 日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MSEtONDA5MkxfT0RoQ3JkbzBrLVo3QWNLRDNTWkgxdm1mM0hmLVJBZm1FVDRCaXh0TzZZTWZ4Ymx3MUVtTkFmQzNLMzIzWXlMT1hNTl9hTEItcnNnU25xM1JYTFZVWjUzZ3h1Mg?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "GMO系「あんしんWPサーバー」不正アクセス、顧客のデータベースなど漏えい 管理者権限奪われる - ITmedia",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85S0JwZlcwT2dJdklqMDI2d2lrRkRGRTFWQm1mWlQxbkRncWl4QzY5ZldWR2kwNE9haENWQUpCcThCcDlEbUJKT21DVzBjRjI0VXdIenlfVkdBOTBLTEgwVld0X3FSWW42RWc?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "雨風太陽「ポケットマルシェ」で不正アクセス、サービス停止で注文情報の照会や発送完了処理ができず 復旧時期は未定 - 合同会社ロケットボーイズ",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOREFKQVlBcERORXFWOEhIUWNnclVuRUlTQW0zRS0yc29IOEdkUE5FN1pJUFR5Nlpab1k0QVJBVWlTZS10Y2dhU3hTVEJaWFJHMXhIWF9TVGFhd3dIRDRNaTJtT1BCZmpobGFuV09fWE5Vd3VwWkt4NG9xU0lWQzVOSXZfN0tzZ2JBWnpsMHBnNkRwd3hfUXpuUkJ5SWhYOXJNbUZMNjA1SQ?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "RKKアプリの会員情報流出か アプリのプラットフォームを提供する企業に不正アクセス 不審なメールにご注意ください - TBS NEWS DIG",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tMjZFek43XzF0RE9TQll2N0t2NkRIWTZia3BVbldWMy0yQk03aDFxYjQ1QmJ2d2luVUh5UlVHdDlTUGxpNVVwUU83OGQ2TlZKM3hVc1NrQ2xtdw?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "全国銀行協会の本人申告・本人開示システムに不正アクセス、約12万4000人の個人情報が漏えいした可能性 - INTERNET Watch",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1ZGZCc28xVExhY3ZnTTFiV3BlTlRTRFozeVlfSGV4T05jOFRpQTlvRlk0cjRaUGtWbjlCSnhTMlVwYlFYVnRQbGtkbW1Rakh0YzFrSHNCNm5KNlBZRlcycjlPdE1CSEdpTDFr?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "テレビ朝日にサイバー攻撃、社内業務システムへの不正アクセスで個人情報漏洩の恐れ 関係システムを停止、放送への影響は確認されず|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa01HQlZJb3h5cUJJODVOOXBuSG4yTGYyanZTc25tTlB5N0h3ekpaOVgxZnZsTWRnUC1CeHlGY3lXdDRncjJIdFVaUXdKVlVUaUd2VUNQM2lnckRqNzB0cEVNN1ltX3ZBU01BU2VaM05YTzZWMzMzdVFXZ2RuOVhuOTFOanFMU1dCcUhzTEl6YjFtQ0RiS3NjMHg4WE41R2JjbEZJXzEzcw?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "全国銀行協会 約12万4000人の個人情報漏えいの可能性 不正アクセス受け（2026年12月10日掲載） - 日テレNEWS NNN",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9iOXQ1S1psVXlaMWdWY0FlamhwOXRGR0JEN0xkcXRIRjlUWVJ4U2hvX2dYTTZSVjAzbldjOFVUOXJKNFV5QW14eFBfVzV0N2dsWWlHZ2Q0eVNmT2VoaXVTMFM2N3BSS0xMcHpMU2w2THZYWjJTend1SFh5Mzg?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "イードにサイバー攻撃、「レスポンス」など38,765名の個人情報漏洩を確認 業務システムの脆弱性を悪用、所有車や勤務先情報も流出|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRVpaR2FSVm0yOS1yR1g5ODlHcmsySTVSZzlaV2pJZ0tnNzd5eW8wS0Q1Wkt1bW5QbWsyQlpIOE82U2JUSWR5VnJITG1WbkZrX3dGelZyWGlyNHpZRlFhUjF4ZEpXTUVla0I5QkctYWRibXl3YXF6UkNMYW1NWHNTTmNSdHJ3RkdLeHJQbTA1LW96VXIyUnhGUEdNalllbmZnbldmWUkzbEI?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "NTTPCコミュニケーションズ「WebARENA」で472契約の個人情報漏洩の恐れ 24,656契約のIPアドレス・ドメイン名も対象、複数の脆弱性を確認|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYkdraVRVLXZTcVB4RE91c2F2bTZrMDF4UGpPdjA5bGgyN3lPOUhRLXBCOW05U1hVMzRJZ2FERU5ZMldnaUFqZ0lEQTdILVU0YjVjbHk3NUpHdzdrYTBOcHFMc2xXTVNYcVpHVkNPa0ZPcnluNF9RTmhveWhFdUxmZm1HeFVkRENaRVdwNTd3eTFranhhQWlCWUJHMnYyVmc?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "全銀協の信用情報センターに不正アクセス 約12万4千人分が流出か 借入情報も約8千人分 ｜FinTech Journal - ビジネス+IT",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAwbDFlTWlaSXhGSE9rVzlSTTlMbl9RbzFtRzNfWTZtV3Y0T2YtSDBZeGFwdnJQWHQ0bWptVVdic3puVGwwMVVwMmdSZnl6elE?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "「食べログ」開発環境に不正アクセス 氏名など8.5万件流出の恐れ 開発パートナー向けゲートウェイから侵入 - ITmedia",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VYzFLMWY2bXdlUHNaaTVVWVRfd0Zhc0lFS0o3clpIQTBZZmJDaWRxekh4WWhFY25YaHl0a2ZwcWk2RFdkX0RjM01KM2dlT0ZaQkNqSU5wM1d0bnoxakVhd3BXcEdsVWl2Z0E?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "チャンギ空港で170万人の旅券情報流出、クラウド環境に不正アクセス - BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBLQ3FnMDEyM2RKWV9zbEl0RmJfekM4UVFQZnltRjVLME1yN1VBS1dVQkxLeEFrYnZVWHBkR005MndXYjFDbzJWQTNvdzZmUEZZRGlYSjUzN1VTSkwteVNSRjFnTWtjQXlaWmhWRVd6NFQycklW?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "楽天銀行株が午後一段高 「楽天証券、情報漏洩巡り記者会見へ」報道 - 日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qSzFFLThBZkxLQ0s1TzFyT3ZGVGRpcHN3aFRCZUhkWlNPMmZMbHByQmVJaFdyWUhqaml4b1pTSW5aaGhVYlBucE9lV1BzX21JMmpvWXJOd1Zkc3l1ODlvcHZ1dU8xdkxtOU5sdA?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "楽天証券社長、情報漏洩で陳謝－顧客のデータ管理で不備 - Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQmxhbnlwbmZXd2RKZ054QnNNbTE2cXVXMVhLQ0IzeEFlZ3U5ekVKWHRwMmVLRDJ2Zmhvc3U0RnE3Y2tOeDl2WU9xVEdPYnV5SElZbFJrbmVpRFh1Y1d3a19wZzcyZVZkazFZVXRLcjAwaFVPQTRENnZLVW4tUXpFRGQ0OWxRbDdBMzVubndB?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "楽天証券、委託先「KARTE」経由で顧客情報が最大約156.8万件漏えい 連絡先は含まれず ｜FinTech Journal - ビジネス+IT",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvSm0zd2hnNGZacmFBa3hMZGRYMXhzd0dJalFRLUZEMzZJbC1SWk5FOVF0c3dVT0M0WHAtaFNRaERsTFhGUFYwUlJuYnZDS00?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "全銀協、不正アクセスで個人情報漏えいの恐れ 12万人規模 借り入れ情報8000人分も - ニッキンONLINE",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yTk5ScXkzN0lFdkZpeHByOGtRdU5KZkNGbFQxSkY5b25PbDMtbjR0VVVPVl9nVFQ5blRVWEZzekgzUG9BQkJwX180ZGRBZnJWTzZfLTFR?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "サイバー攻撃による情報漏洩件数 今年は6億件超 去年の13倍超 夏以降に件数が急拡大 - テレ朝NEWS",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vc2VfeFhPMnJCYVh4dTVhdU1lLU1wemhMNWg0RTgzTHg5aXI4emdGa3owOVhsQ0Z6RWw0M3BxSTUwaG5YcElrZl9fQWdEUDlOR19jLThUN3MwRFFwdnB0YnpKcTRQRTlPRGZIbHVCcHhrdw?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "楽天証券、補償はどうなる？ 相場は？ 専門家「他社と同額では…」 [情報漏洩・個人情報流出の最新ニュース] - 朝日新聞",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81T194UGN0dVg4TExhdVUtak0yYzZvTGVYUF9CMzk4WVRlWGVfaWk0bGlGVU1SdGRuamF3OUVRMDF4c0tKR0lTR1dKYXV0bWpERVFuaWE3S1JVZzJ1NXZjMVVCUmxRemM?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "食べログの開発環境に不正アクセス、氏名など含むデータ約8.5万件が漏えいのおそれ 開発パートナー向けの接続口から侵入 - テクノエッジ TechnoEdge",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kNmdUcFhzalNEVkl1emZiZkJPTl83QTIzc05LcV9PSFp4azVpamU0RGE2RUFoTFVhMkY0QW9aYkc5a1hLVkRWS0FLeFJreTlDNTBId2psWVB2dWxxTTNoZjV4aDhyTVE?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "看護研修の受講者らの個人情報流出か 沖縄県事業2400件 - 琉球新報デジタル",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WRkJBdTJ3UFk4eUZyYWhmMnozQ3RuRkJiclZYRzcwV2Y5VmdoT1lDQ0dXRzF0QV85eEpySkJmb2NxWjE1OXk0WXM2b0N2N0EwaTdORWU5bC10WTlYcE9uaw?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "楽天証券の情報漏洩、個人は熊よけスプレー・日本刀で防犯へ セコムは最高値 - 日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9TSFZBNk81M09zV0N0TGNXZFR6NHRIb0p2MVhKMFplaDBXNUhQUERLeGpkMzk3Zl9HMk1pWmVEMnRLSnkzZzNvZDB3VlhsNmVsTnNIUlpVSk5VTWF1OTdEcVBfV3o0VkRFUXF1Z3hFc3VqczdGdlhFVWI1NlVzdw?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "県庁内からの個人情報漏えいおそれ、10月以降県庁8部署で確認 - TBS NEWS DIG",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9sZmViazdvQ25ZWmc4LUV4NjVTbmliRTg2MmJJQmxSbHlmbUQwbmFLNHg5UkdmSXJDS0Ywd2pTX245T2VGdWo3NW83UXAtVEJDdzNCbG5UZw?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "不正アクセス影響の109シネマズ 全劇場再開 オンラインチケットも順次（テレビ朝日系（ANN）） - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CdmVPT1RMTF94SnRxTE00OGhpb1ZQMS1SbHN2UzkzQ1RIam1sZy13RC1RUjBYTUhkZF9tUFlBbkRGaXozMXRjWkFwQ2hJOE1xTnBhTXJYVUNpSlJOUWdXSm56YmhmTjdaZm5NVHhGYTR5Vk1ra18wdUEzOTRiWDQ?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "全銀協システムに不正アクセス 約8000人分のローンの借り入れ情報が漏えいか 11日午後に記者会見へ - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vY2FubEFLZURZVTVpR1cyc0hoVDFsYUx2Zlg1V0xXemhYS3VQWFR6UU9qNVNJZ0pUSUhVMjVoVDA3OFQ5TWRKazhlUUUyQmdoOG53WGdib2Fxc1Mwek5OTUdIeVFYbzlQdW5WaDhwR0tpY1VldDJpRDVOTVg5LVk?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "バルテス・ホールディングス[4442]：相次ぐ情報漏えいを受け、企業が見直すべきセキュリティ対策を解説～バルテス、政府の緊急対策パッケージや各機関の注意喚起を整理したホワイトペーパーを公開～ 2026年12月11日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1VWVLRzF3M1pxVHFrMG5LNDZsa3hDTVpiNlhzUmx1X19rN0RvdlQxOVFZZ2dXSjVXX0hDVXZuSHlneXNwdThpLVFDVmgtMll6MVp1QlVab0t1Y2liRW9LUEtaUGVxN1BTRXc?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "全銀協システムに不正アクセス 約8000人分のローンの借り入れ情報が漏えいか 11日午後に記者会見へ - TBS NEWS DIG",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1KSGoxWTBLV3pkLVF0cmJweXZ3RFlXekUxVlROTmlYUlFFMWN3aXJTR2NkWFZ4aXp2cXRycEZZUk1tNlo2d05qamhIc1pVNHVrWFFUN3NNTQ?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "楽天証券の情報漏洩「古典的な手口で破られた」 専門家に聞く - 日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iY0RHcnIwTmdKbGplVWN2RDB1TXJYLWtfZVVDc2hlYktYRlVUdk5lbVM5cnNwOTM4Y0RaLVFENzJCVTlONDZiSEJQa2JPaWxtX2pYa3U2OXRlQng1dEIwNUZEVDhid085emdLQg?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "2026年11月 個人情報漏洩の事例 まとめ-サイバー攻撃・委託先の設定ミス・内部不正・誤送信による被害と対策 - 合同会社ロケットボーイズ",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNd0hGclFJUnQ0NHp0b3BRSjRkcDBScFBlck5RZ1JzYnozMFM0eXp1SDRCTGRDb0JiRTRyOFk5T0k5RzNsZDdCWFU3NUd3NXFweDd3eHYyOUd3TkozcGs1R2dsZEJJQjBSXzFNdmlHSVdVNzNQN0tiM1Fzc1JjOW1VQ3VJeExRdFRmS0E?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "全銀協に不正アクセス 約12万4000人の個人情報流出か、借り入れ情報も - ASCII.jp",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE83aUowN05BZzN0RnZvX2dIbDVkLXo2ek1FNEtPd21ZMkE3anNyTXQ5R2g3Wml2ZkVWT1FBbnJ0aXB6ZEdfOER0c0wtU2NHNHhrbUZaLQ?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "全銀協システムに不正アクセス 約8000人分のローンの借り入れ情報が漏えいか 11日午後に記者会見へ - TBS NEWS DIG",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1aDFZYVNTdkJkbzBsZEtzSUFZWk9ZalJsOEpSVDhXZDFxT2syWk9WcDdkOG9mUDdwUEZiU1hXUi1HLWFDcjRJcHlFWTMtMV9OZ3BsUkViT19FVzRnbkM1VmhlSEotZWdwT2hVcUpyZGxEY1BH?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "【速報】全銀協の運営組織に不正アクセス 約8000人分の借り入れ情報など漏えいの恐れ - テレ朝NEWS",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tbHg2Tlg1dnFURFJRR0VsbllYeG1PdzVaTFpacFUtR21Ja2xTcEVldHpNN0hiY1F4amNyX1FlNE9RN0RIR2g5ME5QbHNwM1lHUm5DMS1IMU9XT256Q19lVFNzbFpDaEpwcG5vUk15bVFmdw?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "素材サイト「イラストAC」「写真AC」など運営、個人情報漏洩「本人確認書類の画像データ」も流出の恐れ（スポニチアネックス） - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HMFMxN0YxSVdpUVFrakFUcnBLNkM2NVNiMGUtYzE5SWI4NmhEdWZ1b1NPTmZhcHc5VENJdkc4VzNDWkJNSGx0cWxpdHBHXzRfcXdTRjFURE1mdmw0RzZrU2VsZENFZ1djQmlDcU1mODVycFktX3lOQTBGZDRkZTg?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "サイバー攻撃による情報漏洩件数 今年は6億件超 夏以降に件数が急拡大 去年の13倍超に（テレビ朝日系（ANN）） - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81WTRodXN0cmxiVnI4OHg1WXAzeWFwS01RTUQzek9XUUVXVDMxREY0alIzVzZXVGNSWWoxUlI3eHBXX2RYLTFqNm9WQ0ZOQXFOZnB1SzZHUllIbXpxZml0ODk3YThkX0NfYlBmN0QyLXNFX0R3N0VMMkdFaXl4ZGs?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "楽天証券、情報漏洩巡り午後4時に記者会見 楠社長が原因や補償説明 | Tweeter BreakingＮews－ツイッ速！ - Howl.Link",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE52TTVFVjRIZ2U5WnFQNXZWQm9QYTV4akVMZ2ZHY1V6TzU5Q2R3V0pzUWRNVUdpaWRiZnVR?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "米ＦＢＩ情報流出、１０万人超か ホワイトハウス職員も - 時事ドットコム",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBBdlprN0V3clF6eDFNVENJWC01OHdzTlVHdEQxRi1sSXdmaTBPWF9GWFhUbE9FNnZZcG1UQ2JaU0Znbm0wd0x0OG1pNk9idlpXcWcwRmZXMWh1LTEzZ1BNSzRsZw?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "「悪用は確認されていない」で安心？ 個人情報流出のお詫びメール“これだけは見落とせない”（AERA DIGITAL） - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mZnFfc1NrYThTSW5JOXNLZTM3YXBuckhsV2tYOWxfZUdTbDU5bVZpZWlJTWk5QlhxY3ZXZXd3ZnU5d1hEb0txS20zdDRoWTdnZ2FsTTJYbHNYY2I3d09wMmZYdTI5X0NkYURLYWFHWUNlUGg0MG85ZnlvVzA1Rjg?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "トライアルの決済アプリ「SU-PAY」にサイバー攻撃、約1万300名の情報漏洩を確認 マイナンバーカードの表面も流出 - 合同会社ロケットボーイズ",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNak9KYmtwUzVGQmJFd2U1QWhOYlhBR2MtQUdZR1ZHWjVYY2hDLTVJVlpuT0FuUUFtZjZINXYtc0xnNDYtdVBpa0VTVy1BYldHd3VVQjZ1Yms1Wi1vSUpJRGFNemt6ZVJNRjlRTnlxRmdnRUU0Y1U3VWJkNm5xczZvQ1hHUnB1TEtDWllKOVRJMllXa3JYV0wwcmh4U3JhclRlRlE?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "テレビ朝日の業務システムに不正アクセス 個人情報など漏えいの恐れ - 株式会社アクト",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0zaXNLcmRNUGlRWF9adkNFLXNqTWNZbkxha1JnbHlCVHpGUVlSUnMzdkFyTkFKaE5ma1dxcW5IeDFTVDJmTXlKMQ?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "楽天証券、外部委託先サービス「KARTE」への不正アクセスで顧客情報が漏えい 年代・性別など最大約156.8万件 - 株式会社アクト",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAxeDNZMlpwMUp3OTB3RzV1SVFoNEExYkVkMUpEdUxjMTZvbVhqeXVHaHpMbXpIUG5Edkg2RUE0UGgzRTJFZmdDUQ?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "ヒマラヤ、プレイド「KARTE」へのサイバー攻撃で40,110件の個人情報漏洩 利用終了から約5年7カ月後に流出 - 合同会社ロケットボーイズ",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb19uNmo5cG1uZ0xqWm5JT1c3Q0xHWTEzUlRMRERXR2dSUENMeklvMU1XbHNWMDlxZlYzcmRDZGY2V05hZHJXQTNJTzVweEx3RmxQdHBCVjh1TGRQRkh0YUVVLW9RaGNHNlhyYUdOaW5oeVRXVFotQURZdXJNMFoxV2Mxb2pXLVVpUDh2eWZzYWlvUQ?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "【更新中】楽天証券、情報漏洩後初の会見 社長「心よりおわび」 - 朝日新聞",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZXFfM2tKbTdmRGJob2hLa21sdGp3Tk5vTkhtYXNyWTlwZ1BGM2VMUmJyVEpQcXRYYWR3TUpxemRLZW9xYzdCTEZzM0daWWhHVFdSUDgwU1hjZERlOVNIYTVxZWZIOURpNUdPa05FWjUyTlk2QldOb1RsNGsyb0FabnVSZ29XbFE?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "フィットイージー、会員管理システムに不正アクセス 会員の個人情報4万3,183件が漏えいのおそれ - 株式会社アクト",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE83Yjdmd2ktQ1AyemlNMzctTTBEdnVCS3BDRWJDMVBjVGt3ZDZjMWEwaDJGTmtmTlFnSVI2N2p5ZzZVMkFPREhiag?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "Aoba-BBT（旧ビジネス・ブレークスルー）にサイバー攻撃、AirCampus・AirSearchを停止 個人情報漏洩の有無を調査中 - 合同会社ロケットボーイズ",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMDRaMjItc0YwMUJtWFFCUGRhWHRpSF95Z19YRVRuc3lwZmsyMy1WRE1pTm5NbW9mS3kxZk9NWXVHUzVjS1JldGNRV0p5eWFPZU9CajBxWkdaNm14VG91OHNNbU13bnplUTFadUhsazlUNGx6RWhRQnpWM2RJcHJFVGZjQUluLVVuOVhWcmJSUXVOcWQ4dGhOSUNxeGVFa1U?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "GMO系レンタルサーバーに不正アクセス、管理者権限奪われ712件の顧客データ流出 - BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YSWdJejdHXzdhU1g4UHhwZjRCekc5aVZlSDZsWGNzUVQ4ZFlDY0NfT3FqQmZnZDRwUGdTNFhvaks3Y25xem1ULThmMWdaU3NQQ0R1VzZhTFhvUjcwcmtJOElWZy1mYWY4QmZPektNM2tzYUxm?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "楽天グループが反落、楽天証券の新たな顧客情報流出が判明 - 株探",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1UjY0QW9NbGgxY0tIT0thcl92a0lwVzdXVHF4UGpybjFBX0FmZV9CcXVXSm5rS3dRSkpodVEwWG5RTFJ2VWkzblVxbE56Yi1HblRKVVAyRWtVbHZ4OS1uMg?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "全銀協、12万人分の個人情報漏えいの恐れ 一部借り入れ情報も 「タイムズカー」漏えいの申告者も影響か（ITmedia NEWS） - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zVnV2UmFTWXFvd25TOUZZRHQ2ZnhvWmhpZTE1R2pGRG85M1JlXzIxRzhMUmIwS1Q5eV9FYUxCNmFkaUMzNnhPUk52cVVpeVh3M0E5Y0l4blFkSDJuNUYzelRDbENzWGJ0MnJSYnJscDNtMW85TGhKOXBoWTNPWVE?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "全銀協、不正アクセスを謝罪 - 京都新聞デジタル",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfcGROcENuYnBEY3ExTTFRbjBJYzl1Zk5FU3JEdnMxd3VlSms0TkhDUXZtZlNDYjhHcURibDlVakJIaUF6eExZNk9WUVROWV9URnV2dERJTFZRSFU?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "雨風太陽－小安い 不正アクセスにより産直EC「ポケットマルシェ」のサービス停止(トレーダーズ・ウェブ) - Yahoo!ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOFNxQ1IyV2daRkpxTjRKbnQ4TTMzQ1h6Y2tzMG1TTE5XR21JZl9TMS1aU3IxTDRNMTQ1TVJIMVY3VS1udHhsaTN2dnJyTGlITWhFc0d3UDJsZjlxclVYX240S3RpeFRNZ19GaERQbXYxSFlaX19yM3h6ZlVBM0xuOFBkUmhDaXc?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "不正アクセス影響の109シネマズ 全劇場再開 オンラインチケットも順次 - NCC長崎文化放送",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Wc3ROQkFyS1FkRU5Xc2lzazZPTUJJU1FNT3lhS1V3WW9tdWotU0tVeDI5UzFiWEVJUG0xMVpiT1g5a3REVG5zS1VScm44TjdiQjU0blB0TVc?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "シンガポールのチャンギ空港、170万人の個人情報流出 パスポート情報含む - 日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaNjllMjRaTF9PSUFhdXNsZHpWeVlLLTNJTzk1YlVMV0NaR1EzbVJrMkZydGVpbUs2M1pZM0E2OVNNSTQ1bV81Q3BqSjBXbFdLZ3JWZDlmSnh4STdGSWpiQ2pzN2ZtTDhDVDNueg?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "クロノスの勤怠・申請承認クラウド「X’sion（クロッシオン）」にサイバー攻撃、AWSの機能制限でサーバー増設ができずアクセス障害 情報漏洩の有無を調査|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT1ZYYXZHZ0VYTG1xSkJqanlIdzBZcEJBZ2U3ME8zVEpSWXZTYWhNYXNTcl9GazAxdGtJUnVpOUQtRnd0VUFwOGdubHMtOTVuNDNGdVVMMU5vd1VCenBiN0VCYVlVa2ZLMTc3cm9UallRXzgzSlA2a1A3VDFDMkRObE0wU013SjJJamozNl9kQkFKN0pUcWMzaEg2NWY?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "全銀協の信用情報センターに不正アクセス 約12.4万人分流出の可能性 - 株式会社アクト",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE83S0dabTlmRlZIU2NpR3dVNVl5M2RoV0hGUExRb05maWlGWnR3UF83d09hNDF6YUNGWk1WSzFWLUxvd3d3empuZg?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "国内で大規模な情報漏洩相次ぐ AI使うサイバー攻撃、激化の前触れか - 日経クロステック Active",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVMHVkS011dkc3UXEzTlpiVnVuZFZTbDJkV3JteVZwZEtsOVVWN2l4dk9rY3BETWduOUNnZ2VDVlFFNGFLUGYyQ3Q2RlBWRUlXb2lIalBxUHhqZDdnbTFpb3ctMXVweDE0UkE?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "楽天証券 KARTE不正アクセスで156万件余の情報漏えいの可能性 - NHKニュース",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5Mm40MHFNY1hQU29lUnI4YXo0dWV0RW90cE1NV1E3WWtOUWNrREVXeXNTZU0yOXRQYURUUjRmRjlFZi1ZSTFrRmtTUVVmQVdmcUpQalZ3Ym5Fa1o4VjVn?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "【楽天証券】外部委託先サービスへ不正アクセス、年齢・性別など最大156万件超漏えい - 株探",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxMlg5NnJQSzJmQ2kzZGFUeGdYcUZfd0V3NXZwM3BZWW5BX0o3YjJkYVdvUWxHX04wZmc1OUZHZTlkWk9UVWQzeWlEdjdWYXFTcUJuSE1sLUxyNC03dGNURA?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "緊急特集 相次ぐ情報漏洩 - 日経クロステック Active",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5xZkpzQTVxVEJYSWNjd3ItM3NPWHRaUFNOdHZLNEVLeHRscEt6QkFIaXI2eXJ1ZzM4S082OThiZzVnUjN6Vk14R0xxTWZPdjNrQTNCNjlRZUtsRldX?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "サイバー攻撃による情報漏洩件数 今年は6億件超 去年の13倍超 夏以降に件数が急拡大 - HOME広島ホームテレビ",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aZTBJWmZUcG1SYkUzVjg0amdpVWVZc1pRVGxtUWJLUUtaYnRBaHlfMkJXZlVzd19TUVJFVzZKTU9DU3IyZVVYZWw3Rl93eHlwcWYzLUJrTWRLZ08tMGFWRnpleWo4d0VS?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "香港でも相次ぐ大規模な個人情報漏洩…医療･金融など180万人のデータ流出､AI台頭でサイバーリスク深刻化 - 東洋経済オンライン",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oYTQtVEFLSXRMbHNXaDJfSWtkbExQZVVXUC15SnQwWUgyQWdQU1ZEcW5obFBYZE9ZS093eGNIdW1rQ0FlMXRwQk9MZ1dncUQyVllFcVFmYmRkdFk?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "全銀協の信用情報システムに不正アクセス 約12万4000人の個人情報流出か、借り入れ情報も - NOVAIST",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wbFRHd2V0SWMxWXpQMXpBdUhGS2tkeGc2WnJRcDZ5b2QxTXU5eERsQlhBeXc1N3FnMWJNbm1Cam1vOFJmQ25ocklHaEluSEFJUkdtWElVMW9hck54OUh4Uw?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "東急リゾーツ＆ステイ、予約システム「talkappi」へのサイバー攻撃で8,842件の個人情報漏洩の恐れ スキー場やホテルの送迎バス予約・問い合わせ情報が対象|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVE9CQS1nLVl0amkxYmN0S0RtMXV2WTcwU3U4Y05QbDhCT1M5ZjhCbFRLZlNoNnhfaWxpYVc3cVA4YzVuUDh4b3IxS1B2VHN1SWJGZnFWRjhhVzNtdU54ZU95RW93Zlo2dkxUNUpSSnVZbkRzRTRGVFpwOFVUcmlRdlRjWGY5S3BIeTN6c29XcVNaQkpVRVVYLUYxSzlpYnc?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "不正アクセス影響の109シネマズ 全劇場再開 オンラインチケットも順次 - HOME広島ホームテレビ",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JREZJeHpkQVhZVnpjN1FjeUY1UW9uTHdmLWs5UHZ0cjFEX2hreVRDRG4yNTFxZGxiUnR0UDUtVWFWRi13NFF3SkRVT2VnSV81VlpGSjg2cF9OcWZ5TzdxSkJJSlB2VWpC?oc=5"
+      }
+    ]
   }
 }
