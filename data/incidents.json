@@ -19150,5 +19150,24 @@
   "2026-12-17": {
     "status": "clean",
     "incidents": []
+  },
+  "2026-12-18": {
+    "status": "bad",
+    "incidents": [
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "サッポロビール、グループの一部Webサイトに不正アクセスの可能性 ブルーシールなど4サイトの停止継続、商品の受注・供給に影響なし|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWl9ndXBnUUQ0RnFJT0JYeTVsa3F1MHU1bVdwOENUT3I4a2owUWdVRWlzTktid1hMZTNaSF9NdzJsUEdfSmszUVhzX3k3YVhWQXFmbUpNWE0tLVpEWUkyZXZsZEYzQldPNXhkaGJDWFhhNk13Qms4WlFPZUkxQTVlVHF2VzlZMVpMQmhGWmVHd0VZRjI1VVVVM3FWUVloUEZVQUE?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "サイバー攻撃で相次ぐ個人情報漏洩 今後の二次被害と犯人の目的は - 日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rWUlzZFpzUXJyRDJZZVR1N19LSUFNY2NxN3B4SHpLSHdJNmJhR3Z0bkxZZ1BQc2VMYTU1Q2w2VnhMclgxaV94aEZzRWlUcGRtNDJnM1dzZzk1QlZQOWN0VTZHem1iaVRWdG01Sg?oc=5"
+      }
+    ]
   }
 }
