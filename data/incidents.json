@@ -19169,5 +19169,52 @@
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rWUlzZFpzUXJyRDJZZVR1N19LSUFNY2NxN3B4SHpLSHdJNmJhR3Z0bkxZZ1BQc2VMYTU1Q2w2VnhMclgxaV94aEZzRWlUcGRtNDJnM1dzZzk1QlZQOWN0VTZHem1iaVRWdG01Sg?oc=5"
       }
     ]
+  },
+  "2026-12-19": {
+    "status": "bad",
+    "incidents": [
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "個人情報流出の二次被害から身を守る パスワード使い回しは厳禁 - 日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5weGNwNklCN0MxdVU4U3I5akgxYmVnU1JJV05BMWhwQmFvNHRSTzJrdWZzeG1jWEE2eWtNd211SlVvYW5MU3NvaGFpWVlDZ1N1RUo3OFdJRUw4NnltWDhJdGVObkN4ZXBNdmdsbg?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "島根県委託事業で情報流出の可能性 不正アクセス確認 - 山陰中央新報デジタル",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UckwteERxQ2lqaTNUdWwyZ0JVYUdxVlpQYzdrOUtxOXNDNlZVZENZVFZ5T3ZvMVNKUDBFY0JBd29hVmFuZ1JQZFhDVXlWNGtwVHkyNXNPWVdQbzA?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "菓子メーカー「カバヤ食品」に不正アクセス 製品出荷など停止 - NHKニュース",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44S2FmNV9INmo1RTFwT3otNkRoM2JZZU52c0lnMDZpNHM0RkQ2MjZtemZsQlUzM3ZuQWtkR2tFOUhZclo2WnFqZnp6Z2lsWFVkTHUzSFpHdHc5RmVtbFdr?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "ファミマ、コピー機サービスで印刷情報漏えいか＝不正アクセスで、約36万件(時事通信) - Yahoo!ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ1NRU2VSX3RuMXVteVBsNTZfdGhMRzJ6MDVsQXcxeUp5eW02ZkEtWjhWOTJQQzVhWGFidFRncUxvNnRhZWR6UFp5LU9ZZDhkS0ZVemJMQV90VmdBbXdJZEMtaGJyQ1paZVNiakJlT2UwLVAwSDM0X3VKcWlxT3J1ejZRTzQ5RFU?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "不正アクセス対策として、どのような方法が効果的だと思いますか？ - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBScmNlbVpPWkFEMFNGeDJEYUQ2WUpSSkp4X0tmQzJpY1R2X1pBLURuaF9HSEFHdVJnTTVOOUVNYUZrNUhETGpSMEtSQnk?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "ファミマ、コピー機連動のスマホサービスに不正アクセス 最大36万件、印刷情報漏えいか - サンスポ",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xX0dua09kSExzbjdQRkZSRXNpSVFiSmlNdzR0OFJOWUhxaGxPSHVaRm4xWjVHdWh0V3BvTEJkVjMwQXJUaE91dWpkSWNZN2F6MlN1UUQzRDY0OExNNTdxdHFjdTJiQzNzZmJTNVZSNm9mZ0ZLcXc?oc=5"
+      }
+    ]
   }
 }
