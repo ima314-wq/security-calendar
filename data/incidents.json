@@ -19216,5 +19216,17 @@
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xX0dua09kSExzbjdQRkZSRXNpSVFiSmlNdzR0OFJOWUhxaGxPSHVaRm4xWjVHdWh0V3BvTEJkVjMwQXJUaE91dWpkSWNZN2F6MlN1UUQzRDY0OExNNTdxdHFjdTJiQzNzZmJTNVZSNm9mZ0ZLcXc?oc=5"
       }
     ]
+  },
+  "2026-12-20": {
+    "status": "bad",
+    "incidents": [
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "トーハン、会員300万人の個人情報漏洩の恐れ 不正アクセスで - 日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1cnZ6dV9IVTB0ZGVsNW85VzRmRklCZUxMQndfQzAtVkdsNERBMXNVVHpWMTdaa3BhMWRqbUl2OXhpd3dpQW1mWU15VUZrWWdfWTVka2xhV3JlekE3SUFhc2Nkbkg2MDlDQ25rZg?oc=5"
+      }
+    ]
   }
 }
