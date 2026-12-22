@@ -19335,5 +19335,31 @@
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONzB2UGh2cmpvSm1wV1ExYW9LWnAtT2lCVVFoaHUyWUtadGloejE4bUhGeERGWjZiOU5xalRhWXlnLU9YQUJNY3dqdzF1RFBuQm51UTdCbHhSUTlHNHlxVVNBQ0FPX1RmRDFmbVlES1E3VzIyWF9JamJLbHRLMTU2WVMwM1F3NkwwWHhXQl8xaWVoNmNZcTJjWnJVcWVscjE3clVxdw?oc=5"
       }
     ]
+  },
+  "2026-12-23": {
+    "status": "bad",
+    "incidents": [
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "不正アクセス相次ぐ ＡＩ悪用危険性身近に 経済回顧２０２６（２） - 福井新聞社",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yRHVDVUNBYVRKWUZjNi16cG9uREJlN3ZqTE9YUkpqeXdJRHlsX2VoQVlTYnFpUHFvRUk4UHZNOUtNdzVESmV5alZ1M214dUlYeEliY0VBQTdjMjdTUHc?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "＜経済回顧２０２６＞（２）不正アクセス ＡＩ悪用、危険性身近 個人情報大量漏えい - 北日本新聞webunプラス",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1VbkVWRW1FRDIyd0Q3SWV0WTgtSDNSV0tVM0xyVHlyWTFRTlVJM2FRNHJfN2F2YTlwT0hzaEJDMTFmQUtEb0Q4UWN3bw?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "（２）サイバー攻撃 不正アクセス相次ぐ - 琉球新報デジタル",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NRHlKa09SZVRUSE9wSUFuWFJkM2pkUmhGX0Vqa0pINEtMUF83T05vb3l6SERiNF85Umd6SzhSMUIzOFV3eUZMeHI5YVNZN05BTURUd0pLcHNUMUpuTWdiRmt3?oc=5"
+      }
+    ]
   }
 }
