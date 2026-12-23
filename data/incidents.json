@@ -19361,5 +19361,31 @@
         "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NRHlKa09SZVRUSE9wSUFuWFJkM2pkUmhGX0Vqa0pINEtMUF83T05vb3l6SERiNF85Umd6SzhSMUIzOFV3eUZMeHI5YVNZN05BTURUd0pLcHNUMUpuTWdiRmt3?oc=5"
       }
     ]
+  },
+  "2026-12-24": {
+    "status": "bad",
+    "incidents": [
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "じゃんぱら、委託先経由の不正アクセスで78万件漏えい 銀行情報や本人確認書類番号も - BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtTkk2QmZJQmRkMjFwdkRtbnhfbmhwU0R5RHVkZ0hCb3JoaVNnRTMwTlVtRzZJcndlSXV0QTZTWGl6cGV0b2wyQTNidDNydTNMemFJdmg4U1ZxMFBHSHp1Q2luejNQOUxkd0FUZERYLWJzUERS?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "カシオ、日米英の通販顧客135万件の情報漏えいか 米Yotpoへの不正アクセスで - BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfUm5yTl84MTNqRjA3aGVwckZoVXZ0Q19sMVJ1WVhVUmZ6M092VXhYTEhqZGM0RXFKc0dObVJBYkswLURGWVRONG5DZXpOQklxY19vWl9QYTlWbDk3b2s3M0NrTW5nRnFzZW1IdmlmdDRadlFC?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "マイナポータルに不正アクセス、電子申請の一部停止 県央3市町村が窓口での手続き呼びかけ - ケンオー・ドットコム",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5VQ1J4c2xRd1d4M2ZRa1A2dnlwaGo4ZF8wb0NzY05pemtwZ1RvaFNxVGp6T3ZuR2F5TUhTdjJVWHFMVmlPN1ZaTGh3?oc=5"
+      }
+    ]
   }
 }
