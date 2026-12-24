@@ -19387,5 +19387,45 @@
         "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5VQ1J4c2xRd1d4M2ZRa1A2dnlwaGo4ZF8wb0NzY05pemtwZ1RvaFNxVGp6T3ZuR2F5TUhTdjJVWHFMVmlPN1ZaTGh3?oc=5"
       }
     ]
+  },
+  "2026-12-25": {
+    "status": "bad",
+    "incidents": [
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "不正アクセス被害を受けた企業は13.2％に急増。大企業と中小企業で対策・人材確保に格差 - HRプロ",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwYm1henR2LTVJVlAyZ2poNkJUU3BZTVNLeTF5NXpGOUtZSThnNWFma19XSmZtR3ZiRG55YzhQaXQ2dU1rd2pxR2RRenVaRkxoZmZTdTZIelpMbjhldTVRUQ?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "平時の個人情報漏えい、軽視は禁物！ 来るサイバー攻撃の〝嵐〟に備えよ（Wedge（ウェッジ）） - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEUHlQeko5S3A1MkQ2TE1ucHVZLXpHN1A1Vm5YRmZiZGR6QUhqNV9iT2RVTURzN0RfdEFIVjBPakxldkhuTm5aYmhndFBJM1BKLUYtNWVfdEdmUU02MDYyb2tsZGtBTmlDYkxwRGlQcDEydXFPa1N3bTVROGs4aXM?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "ＪＫＡ不正アクセスで富山競輪など中止 松山や岸和田も ２５日も一部順延、打ち切り（北國新聞社） - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXRjBiM0VnSTdudXREenF2ZkVRbjRzSDBrTnJkUnJ6eVJRT1Y2TS1kUGl1ZXVaMUF0NXVQekVwc3ZzNFI0TjdiNVFGdXhVelJYNGRZZVMyRzVDdW1kaHFvWjlkNl9WSnZIYUFFdm9MWExTUTVjcTdJU3JXeDlBMWc?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "北海道4市町で住民情報漏洩の恐れ 無断再委託先の端末にデータ残存 - 日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByZDd6bTNPMXluallmeXlTV0hzVGgtTHk0T1lhcWVrR05UVnRhMkV2UllJYjRKbFNoYW5QTDU5eFZROWFjMGVHdWxXWHBCRi1wUjRnek5zei1QcmlCRW53cVVOMVFQWUwxdl8wMA?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "オーストラリアのファッションブランド「Supré」でカード情報流出 3万2,000人超に影響の可能性、6週間にわたり不正アクセス - NICHIGO PRESS",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1XMUZRcFJtb3lkMHdqdWNvS05IY2N1U3pUNld1UlZCanNCbmRabEtPbG9CZjB6LTA0QXpJeFJMRTlOcDB3LVN0OVlSdThDRnBENHRr?oc=5"
+      }
+    ]
   }
 }
