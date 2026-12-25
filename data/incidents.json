@@ -19427,5 +19427,73 @@
         "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1XMUZRcFJtb3lkMHdqdWNvS05IY2N1U3pUNld1UlZCanNCbmRabEtPbG9CZjB6LTA0QXpJeFJMRTlOcDB3LVN0OVlSdThDRnBENHRr?oc=5"
       }
     ]
+  },
+  "2026-12-26": {
+    "status": "bad",
+    "incidents": [
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "AMEDの評価システムに不正アクセス、約15.6万ファイル漏えい 評価委員の生年月日も - ビジネス+IT",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1sem4tb1gtcGFPM21ONUpXNHh4d2tWRm1NYjNldFFSYjZfNVpJc0hpZHk3QlV5aGZIbnJiblZ0WWRzdkpZc2M1bDlpOTN2Rk5KOW80?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "日本ゴルフ協会 不正アクセス被害…プロ・アマ1万2400人の個人情報流出（スポニチアネックス） - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzNkZEb2l6aVJ2YkF2OEtXQ2QwNEFKb18yVGFNckNCRnlBS3hNXzB4TlBlR3plUGIzNU5zeFM0WDJpNGhubm5RRFFlSGNkTnY2Uzk3N1VKell1RmFBemNndEhKdTMxVGprOUhMeW0xSk1nUmpSTkRGaVhGV2x4N28?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "マイナポータルが不正アクセス、マイナカード利用者ら不安の声…「攻撃受ける間口広がりリスク高まっていた」指摘も - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PbzM5SE01UDFjcEJSZW5weVBaZUtmbERPTnlmclZoT1JqdlV6QXpia2xxVjRZcHZMUFZjY21EME1rdHd4YkZ2ZHhCWUFQUVpHYUYxbG4zTFZxT3dtVUFQR2JBRi0wQ0t6Qm1iVURZOHI3VzFWZ2p6WGU1YkJSaTQ?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "「セカンドストリート」ECサイトから個人情報漏洩5万4000件 クレカの番号全桁やセキュリティコードも - 中日新聞Web",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82YnozcjNYbEc5Qnk0UUU5cVlJLUpoUDhqZkV3c1NJbHpJbWs3ZWVlZEZpYnlpblZPbFJtcTJFV2JPcFF5SUNVVVZRdmM3Uk9aNDJ4bw?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "ゆうちょ銀行の「国際送金」ネットサービスに不正アクセス…利用者の口座番号など漏えいの可能性 - 読売新聞",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vQ1M0YkhfWFdFcV9fZERpYWlqbkJTWFlDbmtWTWRyU1AxaW9HQWFyOURsN2V3R2RPTlhFVklNU2I2WTZ4Ym5fMjVkY3RLeFFYT3RnY20xZ3UzcHBEcFZ4N1hRMFQ?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "「マイナポータル」30万人分の個人情報漏えいか 9000人分のマイナンバーも「多大なご迷惑を…」デジタル大臣が謝罪 - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiWFItMk4tMko4NllyLWUyTEtOTWVZRi1QRVdyQnhZdVVqQTZ4RktCVlRJQTdLc2l1YXBMS2V0ajd3TXRDc2VrWnhhdlpPaV9pMWtMNHZ4X3J0NGVyNERQek5KODlyV2pfNklTWjBXYkpnbUFoNFBNd1BmRmM0bGM?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "イケア・ジャパン、顧客情報288万人分漏洩か 委託先に不正アクセス - 日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KSExicElYb29LTkdvZWxtTW01M25uSzBpUHg2NVFhMWhkaDFjYS1tc1ZPZkFnMndfdUtJbWdCblZkTlNPdVYwTk1RdjRYajlNaVV3M1B2UjgtZXhpcmdHRW1YejF5RmdWbUVwcA?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "AMED評価システムに不正アクセス、提案書など15.6万ファイル流出 委員の生年月日も - BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BNEhCTElDYXlnNHkzam5TeHExbmFmQ1RTOUlHNFY0MHNWdTlMblY4QkdLU1U4amJvRUxfLWJFU1ZiZ2RTa3JjQktEellwa3JaYzByVGpsWnRHN1kzZHNMZUdSZ3JQUEloNE9KczRfVW1jX2Z0?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "「マイナポータル」30万人分の個人情報漏えいか 9000人分のマイナンバーも「多大なご迷惑を…」デジタル大臣が謝罪 - TBS NEWS DIG",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5xVTVHX1dWS2lDa1ZaS3NiVkNJb1RKQ0ZxWnFKRDdLLXBtTnEwSHpmM2Rqczh4QUZzdDU4OGdoV25QRl85ekhmWFBGTmpfTWVzVWRELUFldw?oc=5"
+      }
+    ]
   }
 }
