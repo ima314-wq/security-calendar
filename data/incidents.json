@@ -19495,5 +19495,17 @@
         "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5xVTVHX1dWS2lDa1ZaS3NiVkNJb1RKQ0ZxWnFKRDdLLXBtTnEwSHpmM2Rqczh4QUZzdDU4OGdoV25QRl85ekhmWFBGTmpfTWVzVWRELUFldw?oc=5"
       }
     ]
+  },
+  "2026-12-27": {
+    "status": "bad",
+    "incidents": [
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "USAEL、旅行会社向けシステム「TRIPHOO」に不正アクセス 予約情報約235万件が漏えいの恐れ - TRAICY（トライシー）",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAwSnZjT2ZvUnpldjN3aGtNWm9pa3BMZEdRc2NvektCeDBFMG1Cak1aYV94Vi12WEZsR2NvdVN6YjhiM2EyLXlLQlUtd1MwZUdtaWpLTVNNTQ?oc=5"
+      }
+    ]
   }
 }
