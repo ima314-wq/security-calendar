@@ -19507,5 +19507,45 @@
         "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAwSnZjT2ZvUnpldjN3aGtNWm9pa3BMZEdRc2NvektCeDBFMG1Cak1aYV94Vi12WEZsR2NvdVN6YjhiM2EyLXlLQlUtd1MwZUdtaWpLTVNNTQ?oc=5"
       }
     ]
+  },
+  "2026-12-28": {
+    "status": "bad",
+    "incidents": [
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "個人情報漏えい６億件 ＡＩ悪用不正アクセス相次ぎ ２６年過去最多、１９倍に激増 - 山陰中央新報デジタル",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFVEkyM1JqVFJoRE9LNXhuMkRpZ09Id0xnOWhCZnUzMm4xWFhESmN1dVVscGZKRzd1NW8yUWxuNW5yN0hKQXVRcDFRZE8wUTRra1RCNG1veW0zSXc?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "旅館・ホテル向け予約基盤「らく通」が不正アクセスで停止、27日18時時点も利用できず - ビジネス+IT",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5TV3dSenVTbnFkNEQ1aWltQ2ZObDNzcVM5M0ZMT2RWbkZQTWswdjhhRWhCRUhQbmpLRWhCdkhJWkhoNzZRdzU0UlZGYzNkUkpiS3JJ?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "一般質問報告「不正アクセスによる情報セキュリティ対応について」20261214 - 選挙ドットコム",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nbnFRcklGcHdiVmF2WV9nYnpRRFlWXzE4dnhqVUJFdTVwVHQ1OWxWbDZLNl9NYVhGZnA5Qkk3SUdBTE9scEVLTEN5Y3FaSHg0NGRPQ3VkYzI2eVl0bUxR?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "NHK学園高校でシステムへの不正アクセス 生徒の氏名4244人分など漏洩か (2026年12月27日掲載) - ライブドアニュース",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LM1dzc2NJNUdtalZzbE14VlZpODRhUmdpV2JGd2tNMVJtSDQ4NVBGYUk2S0lyRktZOHFva3l4T1JJVUdmUEFwUFE2aFU4VlBIb3NsRWZ1ZVgwTmZwdEE?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "ＮＨＧヘルス、110万人の個人情報に不正アクセス - NNAアジア",
+        "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9JR1NtTm5yeU1kOFJ3dUpQbGRtalBDSWlJdmNMRlZvRnZZTzduemppN3ZnNGs2OVRYVUd2X2FPcFpSSmxDSnc?oc=5"
+      }
+    ]
   }
 }
