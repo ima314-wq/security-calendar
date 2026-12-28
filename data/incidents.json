@@ -19547,5 +19547,157 @@
         "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9JR1NtTm5yeU1kOFJ3dUpQbGRtalBDSWlJdmNMRlZvRnZZTzduemppN3ZnNGs2OVRYVUd2X2FPcFpSSmxDSnc?oc=5"
       }
     ]
+  },
+  "2026-12-29": {
+    "status": "bad",
+    "incidents": [
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "マイナポータルを利用したオンライン申請システムへの不正アクセスについて - 和泉市",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVTl4akR2dmJudEtPT2M1eG9Mb3ZzUFNRSmtUdnJ0WmI0TFQ5NlpmVkxUb1JRa1JtLXhxYnBHb3VVbmVPT1piSFBMQW5RX1BuYVk0VXJsbUZIc1VfaXpzNmVBQmU4NG9HRUFuV3dZLWoybEVYTjZFVVpNMHBST0xBSVYtWlp5TktHRGFDenVoSGZlM0pnb3c?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "日本サッカー協会（JFA）運営の複数のサービスに不正アクセス - ScanNetSecurity",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XRWw5M3ZfeDAzbTNnSVJ2R1pyemZhcF9LYTJjb1ZMQUUta01yWFRhYkc4Tk9QRVlGdTFaUjVyNFc3RTdOOGJNbFBwYmhKRzN1VGtsaVZ5OG9hRldiNGJTcl81RE1LaG8xMkFCSg?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "相次いだ不正アクセス事案、漏えい恐れの個人情報は6億件超でも「まだ序の口」と専門家 - 東京新聞",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1BOG5PZVRLQzhqb1NRSk9CTThmOW0zay1NdEQ1YmpZZnI3T3ZPQVRpdVhzS3NxVy14RHd3eVMxWFJWbzljaW9fUUFNTkN3M1VJNjM4?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "イオンネットスーパー、不正アクセスでサイト停止 クレカ情報は対象外 - CNET Japan",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqWTdpOHY3SHlWRmVwelM4Yng5VGtxVnduTnFrQ293b01KeUJRQlNCSnBVZVlmX05ldFBvMGdMUXJfc21ZVXVaVC1nSmtMUXJ4UGc?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "イオンネットスーパー、不正アクセスでサイト停止 クレカ情報は対象外 - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nUEFnVkU4dG1vVk9feHdjWmJhdFpHRG8xM1BqR3diQWE3RmNDdHpoLU00blZtWk9WbEtxZ1dnM3pfOTNYMVVRZ0tHeU0zQjhzZ1U5MmRsWk4tazl0RzVRYmRZMlVRWTh0Y3lvZ0xmWXpwXzVzUHNqM1BQaW00cVE?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "NTT西日本「証明書発行サービス」に不正アクセス、一部の証明書が外部に漏えい - ScanNetSecurity",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yQkk3Q2RkeTZleGZXVmdrWk9FbC1wSzFQTXczSjlzdG1DNGp0WVhyazdaZ0hiTzB2dlBGbnRiNWlIeGhVNjhSR1FDSGxSdzNhTTg5UVQwSWdhWkNlX2RKY2E0RnJmTDNUZzRURQ?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "ベネッセ「進研ゼミ 中学講座」に不正アクセス 会員番号2万2863件、114件は氏名なども流出か - CNET Japan",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0aW5tTEZfWW1Fb0V4bS1tQlNkczZEN0hQYUxfRzhhSllDWTZ2OFNPeldyYWRWbURoNVNkeUdLLS13TXhhcWVUVFk1MHctekR0aVE?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "「ショップサーブ」など6サービスの停止が続くEストアー。不正アクセスで情報流出の可能性に言及、再開はまだ未定 - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlRWNtOExQWXZRSVlvaTNlcGNyTWpSU2c1bFo3cVdfQ1I2SWNzbzYtM1BuYUJOeHNFS0FIT3JuNW4zSFJ2RVA5bnhRYk9EWTVrZjA2SWVFMG1VTnR1WFVqSnVUM1BlbzM1QnNleUtMNlBYVlBDNG4yZDFsamFlM0E?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "「不正アクセスを受けたことがある」約1割の企業で 今や経営に欠かせない情報セキュリティ対策 課題は「従業員の意識改革」が最多4割 「対策費用の捻出」、「専門知識のある人材確保」資金・人的リソースなどの課題も 東京商工リサーチ/青森（ＡＴＶ青森テレビ） - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42bE9vd0hWUVpScEhaM3pCSzFEWmFVU193VWlTS3Rqci1PeW9KNDBkLURHQUhnU2tSRzVraXlzMkgtNW5BdlV0LWdwLW5xZS04U0JRUXpFeUxuOUVFWVVQc2ZMdmpab29kWmpKYXNqNTNPaFlOc0JQQlFDM2hDQzg?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "オピ注目：ごめんで終わり？モヤモヤも越年 個人情報流出に甘すぎる法制度 - 毎日新聞",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLV2x1V3F0N04yZUpHNldSX2M0ZXU0dUpQX0swZkNfSG42Z0dGLWYzaGdSVEh5azJRdE5NWk5hQmlBclNydUNhMWZUS3BRellBdnJwbmZyTUhDcGdLRi05TVZudGw0Zjhp?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "「不正アクセスを受けたことがある」約１割の企業で 今や経営に欠かせない情報セキュリティ対策 課題は「従業員の意識改革」が最多４割 「対策費用の捻出」、「専門知識のある人材確保」資金・人的リソースなどの課題も 東京商工リサーチ／青森 | TBS NEWS DIG (1ページ) - TBS NEWS DIG",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TaXpmOF9tS0oyc0MtaG5jYmdTd3VhN0ZIT2RlcVJhc0FnbVFsZGRxTXBjWG5lY05GN0Rnck1ZOE9xWGo1LVZQbWdzSUt5ekNrcEoxaVNDemtaVm1sbF81UjZOU3E?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "不正アクセスは防げなくても、説明まで止めてよいのか #エキスパートトピ（森井昌克） - エキスパート - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZG5FNXJLdGVCRTBmdkMtNFZaOHdiXzAwSXhqbXF5eU1PWElwdnlNdlFfWG5NYVYzNElMekR5UXh4THY3T3JkTi1LNEVvZjRtZWN6Zmx0TU91bzB2S01pX1B5V1RoVjZQakZ0dzhNRkJudWVlQVFTMndFOGM2ZnNsLTduYVdubkR1?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "天地人への不正アクセス、福島市は最大延べ12.9万件 大分県・下関市も漏えいの可能性 - ビジネス+IT",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1oWjEySHl1Ml84RXJ6MmJfTFNKUEZQZ2hNRG9VZ2RYSlZ3UDdUV1Jpci1Wci1ka1NrWk1mc2JKWDA0elRzSHNtZFdPTVZxbHV2R2VV?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "デジタル庁、GSSのファイル共有サービスへの不正アクセスで個人情報約6万1,000件が漏洩した恐れ 公務員や民間事業者も対象｜情報漏洩ニュース - 合同会社ロケットボーイズ",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVk1weUNoQkpTNTZ2ekVfdGpiR0lmdjNHVmtLLXFkS2RiRXk5dElIeEVVMGE2RzQyVmVSYlRnT3NEYlc5cmlvNE5hejdVZ0lBcUFOSThRdzIzWTJnaV8zWFluUVBjX0VkZEpvZVd6M2M0eDdkQ3JJcmRJTGs2YTdkeG1VajlUTFFFSXhZMzdqZ2tHTlpJWEhZZUJHV21wRGxrMEcyby1qVzBIRTdULWkyTjBB?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "「ショップサーブ」など6サービスの停止が続くEストアー。不正アクセスで情報流出の可能性に言及、再開はまだ未定 - ネットショップ担当者フォーラム",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kb2pqbjZnQzFBaUJMczRzMDZ5eFQ2VmJaUzIzSE1INFV5ZlRHXzVYTHB3dXRoeGNoSmZVY3JSTU1rNzJDci1pV1JxRG1GOUhJZnBtby04aHdjY0Ri?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "【マイナポータル】電子申請に不正アクセス、「途中でやめた申請」のデータも漏えいの可能性。約30万人、帰省中に親と確かめたい3つのこと（LIMO） - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaW1wVHpHdF9yaDhKRVJESUdob2tVaWw4eFNUQmlvdzItc1FtSWx3Uk12Tkt5N0F4WV96Njh1bklRX0hhcEhmd1otRTQ4NFJiLWU5WTluYl9VVHQ1aFJwbWNEOE56YUUzajdZODRHRXRFbWJZSWtHT1pRSXBMUjlxSEVSMHNnbG5KY1lVY2VB?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "不正アクセス、水道利用者の個人情報12万9055件漏えいか 福島市 - 47NEWS",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE90OVZUWUZ5UF92MDRNckU1eEE1V3ZzaVNnZ1h1Mm93ZkxFckpuQU1WS2hyckJMc2xXY2xJcmhFazN0SDNPMmlLejNqOA?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "なぜ「送信していない」個人情報が漏れるのか、マイナポータル関連システムの不正アクセスで浮かんだ盲点 「念のため取っておこう」が招く個人情報漏えいのリスク、企業も問われる「どう守るか」の手前にある「いつ消すか」(1/5) - JBpress",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kYXBhRzBQT2hlRDEtYmVNcHlQTnVySk00ZUlLY3d0MjJ5b2FCUmNhV2VoYUhUX2lnTDNRQ0NmMlZPX3RYRjl6cmVEbU1ub0NmalZ2NGNR?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "今日からできる自衛策とは 相次ぐ個人情報流出を専門家が読み解く - 朝日新聞",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4zbmR5TWNZRHBhdUEya1VtaDRUc3ZkVzR1Q1dnZkpKV3BpQ2d5MjVwVEdoeTQxVUtSY2dDNnhHcENJa3MxZjkxWEZ3eTBuUEZmN0x4dUZrUDUzX1FWTkxvaUtiS0hBNHpTU2c?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "【マイナポータル】電子申請に不正アクセス、「途中でやめた申請」のデータも漏えいの可能性。約30万人、帰省中に親と確かめたい3つのこと（LIMO） - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZlQ3VzFPVzVHTTM3ZXlodE5JSVFqeVpCenZQTGVnN3JtQmZueGVyUjFUV3FfSTJQbVoySXl3Z1Zqb1dOS0dqRHUtcDBRQ1Z4NHdWVGpHVVFXYTVvVlRmYU1fcVd4Y3p1ZVB1ZkNyUkdEMjYzSTU1OUcyVGNzRWdQaVoyN1MwQnFI?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "地銀など13行の銀行アプリ、再開は1月下旬以降に SBI系への不正アクセスで停止 - CNET Japan",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fUEpjdGx5bDFLNG1QOFpWYVRVLUNuWEZYSWg0dFVmVldvdFY0WmFzeTRuY0Y3ZFlzeGowanQxT2R0YTdTVzQtWDVyTEgySTliY0E?oc=5"
+      }
+    ]
   }
 }
