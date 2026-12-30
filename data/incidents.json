@@ -19767,5 +19767,101 @@
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBub2xkQ0pYNEZqd0Z5NXI0LVhEeFpWTWc4bmhtOS1qY0dPM3RDUGVyN3lqSTZtYkpWSkpEUkxGV3BuLWZQb3UycndJWDRUZkdPODhaQkVnLVdYOVJFTGNZbmR2VGx3NkVLWVJhSzUyRTcwVzVn?oc=5"
       }
     ]
+  },
+  "2026-12-31": {
+    "status": "bad",
+    "incidents": [
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "個人情報流出の「見舞金」の金額、納得できる？ 免許証の漏えいでも企業により差も…救済の仕組みは未整備 - 東京新聞",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Na2F2UGd4Wk1iSDBEazdzWEtnOHFTNlRza0g1VzNBbnh3T2VYamZQd1VZQ0JWSHhfdDE1X2FPQmdDSERveUVzSFBYcnpjVEpHVXpB?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "当社サービスへの不正アクセスに関するお詫びとご報告 - PR TIMES",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCUENqYlNHS2tTdkxud0U5OVpPV1M5UTUwMUp2eWJucm9xOHhZeWhZdEZPMWlzSEpuQ1R3cDRGT0lYZkRHbWhKWVZXbW5DT1dtajRVRUdjSFJ1VzJJaDlWOWNKNEJINDY2OVpR?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "8億件超の情報漏えい、その先に何が起こるのか ―2027年、サイバー犯罪は第三のフェーズへ―（森井昌克） - エキスパート - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN2RYUkYxYmZQMnFfd2ZkY0J3S1ZlVGp1ckhzdUlfZjhZRU1ObWFFb3psclZyRTY0aG9GUUJsdWV3M3NiOVc0ZC1JQzVwV01iMm43NDdaMVBMRnlkaTJOMzVldVRfMTJFWmFCbU9BSFlSOUFZaDNfZU9IR3lqb05FSWhfQ0dOVWRn?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "社説情報流出相次ぐ１年／ＡＩが揺るがす「安全」 - 北日本新聞webunプラス",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jMTBTMXBRb2NmTVRRWmdVam9lSFdrZ2pTMi0tb2VCMmtxbV90b18tcTNteDdtQjJROFk5dEFPZWhmRV95eTBGRGtTSQ?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "＜社説＞ＡＩ時代の情報流出 対策徹底で正しく恐れよう - 河北新報オンライン",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55RC01a0t0c0c0WmRNMTBDNkNTdkw1UkFtT0o3bVdaSEp5aTQ2RnFDNV9TRTlmLXFPLXJtWm5Sbm9YWVFfdWU4cTg4RHhBQlJsNHpZRlk4aHFmWHM?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "サイバー攻撃の経済学「セキュリティ・エコノミクス」とは - 毎日新聞",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwbmgwOGpJZmMwZE9xOHAwZC1TYlFsWG9MZWhFZldjRlpTenY1bTVMN21hdG1DNzg1bU9pX1FlT0VScEUyakg2YkdBdkVQMzlBaWkwbUVfMzU4N1RBSm5ONklCdGtqMnRTWlA4ZGZ0LW12NkdHZVRieVBZMFhuT3M?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "オクタやセンチネルワンが続伸 グーグルＡＩへの不正アクセスで＝米国株個別(株探ニュース) - Yahoo!ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNXBpTXg2V05zTjhBRDVDMGZtRWY0dzFZNDhKSElFNlZ3TE5TdjhTUVp1UWlMdE5ldXdJOWw2ZTJ1NGRYOUM0cEJUY05rLTc3Vk1Kb2lJN1ZXTWI1R2gtWmZkVm1FNXJ6Y0lIU1BvMER1QjF1R0lJU2pzVTZxTHhES1hMZ28xeDg?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "鎌倉新書子会社のベル少額短期保険にサイバー攻撃、延べ約9万6千人分の個人情報漏洩の恐れ 契約情報や支部向けサイトのパスワードも対象 - 合同会社ロケットボーイズ",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQN2l0RmJOUndoam04QmhSV2lBalFNdEpta1RLT2V5eXJnb0NpaXVHcXVPTWZoaGVNZi1OYzZSa05XTUQ5LXBLeU45VlRqZ1dLNjkyamJud19WZFR0WlNFaGpmY2tGYXpUOE5vMEU5YTMtaFQ0cEFQbHpVRGM2WXRON3huNXVkRWxBYmhMX2NteGI0TjZfOHFubDBMSE1xY1o3NjZNUFhiTQ?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "トレジャー・ファクトリーの通販2サイトで決済画面が3回改ざん、カード決済1,261件で情報漏洩の恐れ｜情報漏洩ニュース - 合同会社ロケットボーイズ",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObGZXSjluUE1neGdBT3dGZTJYZmFhTXdNNHhXd2phVTB3SF9ZUUJKazZQbDhyZkVaa2tGX0JpQUJSZ3l4TDRROUx5VXRVQlRVbTVWLUxlbmc2TFd4d1pUeGlxOFJLWndXVW1pYlc5LTRyWDRIZEFxdXhnNnR0b3J3NQ?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "マツダ 社内システムに不正アクセス １万件超の個人情報漏えいの可能性 - au Webポータル",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3Q2YwQUEwRVZBaFNRd0ZPeTBqVFFJTzFjN0NqUUlaUmdlVXFMa0VCbFZGQXgtTENNdGk1b1hkbzVRRnFld3dZLWZwUFdGLWtXQjlOYVFFWXM4bjJxSlRqa0hFZmNWTDh1TXhpcjl3?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "マツダ　社内システムに不正アクセス　１万件超の個人情報漏えいの可能性 - ｄメニューニュース",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kMWU1LXdaR2dDc3QtcjJ5ZE53cHcySng2OVZRc3NzaklMRXJpS1NGVnY3VzgwSTdWdW0zeGh2X3JxVkpuTTItWGFmYzdBenNmOGNQRmpGWkx4WmVzV0JvVEViaEhOVmxlQ1VQTtIBckFVX3lxTE5iQ2duYXEtdjh5QU41M0pfUUR3b09CZDJwTFd0WU5OcVp5OVBxLWJxYUVrcmpCMUtxbWFPZFY5SFc5SG5fQURBNFJRUVUxTVdjTlhIODhjLUlMLS04WXgzWlFkRkZNUUd2U001VUdOM2NpQQ?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "スペインサッカー連盟にサイバー攻撃、新たな不正アクセスでデータ流出に懸念 - Goal.com",
+        "url": "https://news.google.com/rss/articles/CBMi3gRBVV95cUxQdEtSMVoxcUtkejM0a1pDZjJJc1M5b2Qtcjhhek13OWpVVzY3Z3pNYUhMLWtzMzNoNnhQUGp5MVRFNzg2RE5HYVE2RnJEb2dPQ0o1SGxaSk9QUGM5bi0yR1BOZ25Ea3lLOUhwV0VpNnpURUxkSFlSaHNGOUVYdmVVZVJFckpvbmZXQXkwd2dpQXdaQ3ItV25PU3JEMndYdV9hQ0E0X28xSmRRbTNxRzdWUjQzMFhCVmhfSUVJX0VEWTVpWEdVSDlUcV9NbHd5dWY4ZjBEak1hX2txVndIM3FLaDlCcVdvMFloWWd3NUZiUmZUYXNlaWNwM3l5TGFfZjhNZ1lfZC1Odzc2cHp3OWVoaEVCOUwtaURzWENSMFpGUlROcHBndzdqWFR6ckl0cF9oTG1DZjI3Y3hfbjYyWkxibTVPbHFaTjZSaUFIUklEeVZUNVA5MnhWXzBKM0owbldKQnBOeW1YU2E0dmhmSElwQVhfY3NIT0dKSXA1NUZiY0NMaC1aSFFKT0c0YVV6dmg5WWJSNlNfaEMyMVN6X2d5M19rYWtaZWFJT1BiaFpNY3NWay1wYzVsYWlLa2FVZ3ZUN1lmQS1NaURzSnhBTXhzcXl5OXdMX2Z1MG9mTXhlZDNNU0RsdTB3WTljdGhVNUlxZWNjN1p6TGJBWmgxOVBsckRCY19uWVMtTk55TUJ2NWdVYkhpcmstQ29Qb2lmR0ltVFl3M3VuNXNhOXZrQzBOcmVxN2pJYWJFNVd1OVZ0bWVSU2s0OG5laHJ2cDlfZzFUMDNlU2RLVlhLZGNWbWc?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "本四高速に不正アクセス 社員らのメアドなど流出 - 徳島新聞デジタル",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JSE0xTlU4M1hoNVZ1Rl83NllHNGdseTF1QkhfMWQ3SXYyUnJzQXI3X2c5UmE2WDVISUhhaTFNWDN6TmlzS21jMjdZZFhDcTdFRFlPMU1R?oc=5"
+      }
+    ]
   }
 }
