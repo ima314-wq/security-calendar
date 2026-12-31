@@ -19863,5 +19863,24 @@
         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JSE0xTlU4M1hoNVZ1Rl83NllHNGdseTF1QkhfMWQ3SXYyUnJzQXI3X2c5UmE2WDVISUhhaTFNWDN6TmlzS21jMjdZZFhDcTdFRFlPMU1R?oc=5"
       }
     ]
+  },
+  "2027-01-01": {
+    "status": "bad",
+    "incidents": [
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "コープさっぽろに不正アクセス、学校給食などの利用者5,967人の個人情報が流出した恐れ 学校名やクラスも対象 - 合同会社ロケットボーイズ",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQV3A3YWJ5Mm9id1JNM1VPWGhlU25aQmJWZTJkV1NVMWh2OU1OY19JUVBEcC1nbFQ1X3JrVExIUlB4SG5Tc2haWTVIVnFGVVVNMzJHYm9FZDFTTHZ3ay13d0dKYWtlaTg5TVF4bEpST2I3bHAzakZfVFZBenZLbDl3SHJJOFdSX3pDcmNDWVlCTUlxQQ?oc=5"
+      },
+      {
+        "company": "報道記事参照",
+        "leak_type": "不正アクセス・漏洩の疑い",
+        "scale": "記事参照",
+        "summary": "データドッグが下落 システムへの不正アクセスが報じられる＝米国株個別(株探ニュース) - Yahoo!ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObDJEdi12VUxtckhuVVJpS0ttdWdObm9aNnBHVTZ0ejl6d2ZHS0FfRmRWNDBfUG5BOUQtQVkyQ01DLTR1RmIxMDc2aTFpOExjOFdxRnUwTmZ2OUZUMTRUeXJseEx6VHFISzdOb1J3QlJ2ZmU1QkpsdlRoZDZyQVVWdDhNOUpsU1k?oc=5"
+      }
+    ]
   }
 }
